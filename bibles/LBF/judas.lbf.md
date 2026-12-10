@@ -1,29 +1,36 @@
-<!-- LBF — La Biblia Fiel
+<!-- LPF (technical id: LBF)
      book: judas
-     source: cgv-reader/data/lbf/nt/judas.md
+     translation: done
+     alignment: done
+     translation_by: John Wry
+     translation_on: 2026-12-10
+     alignment_by: John Wry
+     alignment_on: 2026-12-10
+     source: Biblia-LBF/translation/nt/judas.md
+     sourceCommit: 36684f52799c08433d891ab7607e97b4f348122a
 -->
-Judas 1:1 Judas, siervo de Jesús Cristo y hermano de Jacobo, a los llamados, amados en Dios Padre y guardados para Jesús Cristo:
-Judas 1:2 Misericordia, paz y amor les sean multiplicados.
-Judas 1:3 Amados, poniéndome toda diligencia en escribirles acerca de nuestra común salvación, me vi en la necesidad de escribirles exhortándolos a contender por la fe que una vez fue entregada a los santos.
-Judas 1:4 Porque se han infiltrado algunos hombres, los cuales desde antiguo estaban marcados para esta condenación, impíos, que convierten en lascivia la gracia de nuestro Dios y niegan a nuestro único Dueño y Señor, Jesús Cristo.
-Judas 1:5 Quiero, pues, recordarles, aunque ustedes ya lo saben todo de una vez, que Jesús, habiendo salvado al pueblo de la tierra de Egipto, después destruyó a los que no creyeron;
-Judas 1:6 y a los ángeles que no guardaron su propio dominio, sino que abandonaron su propia morada, los ha guardado bajo tinieblas en cadenas eternas para el juicio del gran día;
-Judas 1:7 como Sodoma y Gomorra y las ciudades de alrededor, las cuales de la misma manera que aquellos se entregaron a la fornicación y fueron tras carne extraña, están puestas como ejemplo, sufriendo el castigo de fuego eterno.
-Judas 1:8 De la misma manera también estos, soñando, mancillan la carne, rechazan la autoridad y blasfeman de las glorias.
-Judas 1:9 Pero cuando Miguel el arcángel, disputando con el diablo, discutía acerca del cuerpo de Moisés, no se atrevió a pronunciar juicio de blasfemia, sino que dijo: «El Señor te reprenda».
-Judas 1:10 Pero estos blasfeman de lo que no conocen, y en lo que por naturaleza, como animales irracionales, sí entienden, en eso se corrompen.
-Judas 1:11 ¡Ay de ellos!, porque han seguido el camino de Caín, y por la paga se han lanzado al error de Balaam, y en la rebelión de Coré perecieron.
-Judas 1:12 Estos son escollos en sus ágapes, banqueteando con ustedes sin temor, apacentándose a sí mismos; nubes sin agua llevadas por los vientos; árboles de otoño sin fruto, dos veces muertos, desarraigados;
-Judas 1:13 olas bravías del mar que espuman sus propias vergüenzas; estrellas errantes, para las cuales la oscuridad de las tinieblas está reservada para siempre.
-Judas 1:14 De estos también profetizó Enoc, el séptimo desde Adán, diciendo: «He aquí, el Señor vino con sus santas miríadas,
-Judas 1:15 para hacer juicio contra todos y convencer a todos los impíos acerca de todas las obras de impiedad que hicieron, y acerca de todas las cosas duras que los pecadores impíos hablaron contra él».
-Judas 1:16 Estos son murmuradores, quejumbrosos, que andan según sus deseos, y su boca habla cosas arrogantes, admirando personas por causa del provecho.
-Judas 1:17 Pero ustedes, amados, acuérdense de las palabras predichas por los apóstoles de nuestro Señor Jesús Cristo,
-Judas 1:18 que les decían: «En el último tiempo habrá burladores que andarán según sus propios deseos de impiedades».
-Judas 1:19 Estos son los que causan divisiones, sensuales, que no tienen el Espíritu.
+Judas 1:1 Judas, siervo de Jesús *el* Cristo y hermano de Jacobo, a los llamados, amados en Dios Padre y guardados para Jesús *el* Cristo:
+Judas 1:2 Que la misericordia y la paz y el amor se multipliquen para ustedes.
+Judas 1:3 Amados, poniendo todo empeño en escribirles sobre la salvación común, tuve necesidad de escribirles, exhortando a luchar por la fe entregada una vez a los santos.
+Judas 1:4 Porque se infiltraron ciertas personas, quienes desde antiguo habían sido señaladas de antemano para este juicio: impías que convierten la gracia de nuestro Dios en desenfreno y niegan a Dios, el único Amo, y a nuestro Señor Jesús, *el* Cristo.
+Judas 1:5 Ahora quiero recordarles, aunque ustedes saben esto de una vez por todas, que el Señor, habiendo rescatado a un pueblo de la tierra de Egipto, en un segundo momento destruyó a los que no creyeron.
+Judas 1:6 Y a los ángeles que no guardaron su propio dominio, sino que abandonaron su propia morada, los ha guardado con cadenas eternas bajo la oscuridad para el juicio del gran día.
+Judas 1:7 Así como Sodoma y Gomorra y las ciudades de sus alrededores, que se entregaron a la inmoralidad sexual de manera semejante a estos y fueron tras otra carne, están puestas como ejemplo, sufriendo el castigo del fuego eterno.
+Judas 1:8 Sin embargo, de igual manera, también estos soñadores manchan la carne, rechazan el dominio y blasfeman contra los seres gloriosos.
+Judas 1:9 Pero Miguel, el arcángel, cuando, disputando con el diablo, debatía sobre el cuerpo de Moisés, no se atrevió a emitir un juicio injurioso, sino que dijo: «Que el Señor te reprenda».
+Judas 1:10 Pero estos injurian todo lo que no conocen; en cambio, todo lo que comprenden por naturaleza, como los animales irracionales, en eso se corrompen.
+Judas 1:11 ¡Ay de ellos! Porque anduvieron por el camino de Caín, y por una recompensa se entregaron al error de Balaam, y perecieron en la oposición de Coré.
+Judas 1:12 Estos son escollos en las comidas de amor de ustedes, banqueteando con ustedes sin temor, pastoreándose a sí mismos; nubes sin agua, arrastradas por los vientos; árboles otoñales sin fruto, muertos dos veces, arrancados de raíz.
+Judas 1:13 Olas feroces del mar que arrojan como espuma sus propias vergüenzas; estrellas errantes, para las cuales ha sido reservada la lobreguez de la oscuridad para siempre.
+Judas 1:14 Y también acerca de estos profetizó Enoc, el séptimo desde Adán, diciendo: «Mira, vino el Señor con Sus santas miríadas».
+Judas 1:15 para ejecutar juicio contra todos y declarar culpables a todos los impíos de entre ellos por todas las obras de su impiedad que realizaron impíamente, y por todas las cosas duras que los pecadores impíos dijeron contra Él.
+Judas 1:16 Estos son murmuradores descontentos que caminan según sus deseos, y su boca dice arrogancias; muestran favoritismo para obtener beneficio.
+Judas 1:17 Pero ustedes, amados, recuerden las palabras que han sido dichas de antemano por los apóstoles de nuestro Señor Jesús, *el* Cristo.
+Judas 1:18 Que les decían que en el último tiempo habrá burladores que andarán según sus propios deseos de impiedades.
+Judas 1:19 Estos son los que se separan: personas naturales que no tienen el Espíritu.
 Judas 1:20 Pero ustedes, amados, edificándose sobre su santísima fe, orando en el Espíritu Santo,
-Judas 1:21 guárdense en el amor de Dios, esperando la misericordia de nuestro Señor Jesús Cristo para vida eterna.
-Judas 1:22 Y a los que dudan, tengan misericordia;
-Judas 1:23 a otros sálvenlos arrebatándolos del fuego; y a otros tengan misericordia con temor, aborreciendo aun la ropa contaminada por la carne.
-Judas 1:24 Y al que es poderoso para guardarlos sin tropiezo y presentarlos delante de su gloria sin tacha con gran alegría,
-Judas 1:25 al único Dios, nuestro Salvador, por medio de Jesús Cristo nuestro Señor, sea gloria, majestad, dominio y autoridad, antes de todo el siglo, y ahora, y por todos los siglos. Amén.
+Judas 1:21 Manténganse en el amor de Dios, esperando la misericordia de nuestro Señor Jesús, *el* Cristo, para vida eterna.
+Judas 1:22 Y tengan misericordia de algunos con discernimiento;
+Judas 1:23 Pero a otros sálvenlos con temor, arrebatándolos del fuego, odiando incluso la túnica manchada por la carne.
+Judas 1:24 Y al que puede guardarlos sin tropiezo y ponerlos de pie ante Su gloria, sin mancha, con júbilo,
+Judas 1:25 Al único Dios sabio, nuestro Salvador, *sean* gloria y majestad, poder y autoridad, tanto ahora como por todos los siglos. Amén.

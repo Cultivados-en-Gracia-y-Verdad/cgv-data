@@ -3,11 +3,11 @@
      translation: done
      alignment: done
      translation_by: John Wry
-     translation_on: 2026-11-06
+     translation_on: 2026-12-11
      alignment_by: John Wry
-     alignment_on: 2026-11-06
+     alignment_on: 2026-12-11
      source: Biblia-LBF/translation/ot/habacuc.md
-     sourceCommit: 28116b93b3b4a00e8c4b4b821df4c0169b592b7d
+     sourceCommit: 179218cd8a9573e92e0aa17ca3d20d157b811b39
 -->
 habacuc 1:1 El oráculo que vio Habacuc, el profeta.
 habacuc 1:2 ¿Hasta cuándo, Yahvé? He clamado y no escuchas. Grito a Ti: «¡Violencia!», y no salvas.
@@ -29,7 +29,7 @@ habacuc 1:17 ¿Por eso vaciará su red y no tendrá piedad al matar naciones con
 habacuc 2:1 Me mantendré en mi puesto de guardia y me situaré sobre una fortificación; y vigilaré para ver qué me dirá y qué responderé respecto de mi reproche.
 habacuc 2:2 Y Yahvé me respondió y dijo: «Escribe la visión y hazla clara sobre las tablas, para que corra quien lea en ella».
 habacuc 2:3 Porque la visión *es* aún para el tiempo señalado; y jadea hacia el fin, y no miente. Si se retrasa, espérala, porque ciertamente vendrá; no tardará.
-habacuc 2:4 Mira: su alma está hinchada; no es recta en él. Y el justo vivirá por su firmeza.
+habacuc 2:4 Mira: su alma está hinchada; no es recta en él. Pero el justo vivirá por su fe firme.
 habacuc 2:5 Pues además el vino traiciona al hombre arrogante, y no permanece quien ha ensanchado su apetito como el Seol; y él *es* como la muerte y no se sacia. Y reunió hacia sí todas las naciones y congregó hacia sí todos los pueblos.
 habacuc 2:6 ¿No entonarán todos estos un proverbio contra él, y una sátira, enigmas para él? Y dirá: «¡Ay del que aumenta lo que no *es* suyo —¿hasta cuándo?— y carga sobre sí pesadas deudas!»
 habacuc 2:7 ¿No se levantarán de repente los que te muerden y despertarán los que te sacuden violentamente? Y serás botín para ellos.
@@ -63,5 +63,5 @@ habacuc 3:14 Perforaste con sus varas la cabeza de sus guerreros; avanzaban como
 habacuc 3:15 Marchaste por el mar con Tus caballos, por un cúmulo de aguas abundantes.
 habacuc 3:16 Escuché, y mi vientre se estremeció; al sonido temblaron mis labios. Entró podredumbre en mis huesos, y temblaba en mi lugar; pues descansaré para el día de angustia, cuando suba contra el pueblo que nos invade.
 habacuc 3:17 Aunque la higuera no brote y no haya fruto en las vides, falle la obra del olivo y los campos no produzcan alimento, el rebaño sea separado del redil y no haya ganado en los establos.
-habacuc 3:18 Pero yo he de exultar en Yahvé; he de alegrarme en el Dios de mi salvación.
+habacuc 3:18 Pero yo me alegraré en Yahvé; me llenaré de gozo en el Dios de mi salvación.
 habacuc 3:19 Yahvé, mi Señor, *es* mi fuerza; e hizo mis pies como *los de* las ciervas, y sobre mis alturas me hará pisar. Para el director, con mi música.

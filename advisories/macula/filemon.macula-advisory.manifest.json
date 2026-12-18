@@ -1,0 +1,50 @@
+{
+  "book": "filemon",
+  "destination": {
+    "commit": "4c43f8963f02b90624a576b4ca12e3eaf2fedee4",
+    "path": "interlinears/NT/filemon.tokens.jsonl",
+    "repository": "Cultivados-en-Gracia-y-Verdad/cgv-data",
+    "sha256": "4e56850325ed7f630709dc75bc1f97bdf41bdc7e4c60bdb5eb46efb8ffe2bab5"
+  },
+  "generator": {
+    "lockSha256": "11415fe22cea533577f844ea23a66203b80911a1a7300a02e5b572ecdf512e38",
+    "sha256": "1c8029ed896cd1fc7707be5e8bc7b9f559933111b404149bb5048c50e92c820e",
+    "version": "0.2.0"
+  },
+  "path": "advisories/macula/filemon.macula-advisory.json",
+  "schema": "macula-advisory-manifest",
+  "schemaVersion": 1,
+  "sha256": "32d26d028d334bb70dd12d0cb7684463d8dcd429bb6d6aa1caace3adbcf1af3a",
+  "statistics": {
+    "ambiguous": 0,
+    "destinationTokens": 334,
+    "excluded": 0,
+    "groups": 246,
+    "groupsReviewed": 0,
+    "mapped": 334,
+    "missing": 0,
+    "oneToMany": 0,
+    "reviewed": 0,
+    "structurally unavailable": 0,
+    "total": 334,
+    "unresolved": 0,
+    "unusedDestination": 0
+  },
+  "upstream": {
+    "adaptation": "Structural labels and terminal identifiers extracted from Clear Bible syntax trees over SBLGNT. Destination references added. See pinned LICENSE.md.",
+    "attribution": "MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/. © 2022–2024 Biblica, Inc. https://creativecommons.org/licenses/by/4.0/",
+    "commit": "8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+    "files": {
+      "LICENSE.md": {
+        "blob": "3becb16406493d31853996281fe1ba3b7fdfaa55",
+        "sha256": "41b49a2387b628a7bc772ddfae3a8af9dd8f4d4470b27b6132f6da6c73e4a557"
+      },
+      "SBLGNT/lowfat/18-philemon.xml": {
+        "blob": "03cecb96c1a1450ce1dd65d18167c51180803473",
+        "sha256": "3782b340f3946192829fe07c229c2201390790bef2536d0223180f28bfaa756d"
+      }
+    },
+    "license": "CC BY 4.0",
+    "repository": "Clear-Bible/macula-greek"
+  }
+}

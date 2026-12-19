@@ -1,0 +1,50 @@
+{
+  "book": "judas",
+  "destination": {
+    "commit": "123f106a6446685e116ab77d73b4b4b6554f81a5",
+    "path": "interlinears/NT/judas.tokens.jsonl",
+    "repository": "Cultivados-en-Gracia-y-Verdad/cgv-data",
+    "sha256": "eee566c6dd0be4d2fb45bc43c49eaa10f309ac03e0d4496f481ded60299c39fc"
+  },
+  "generator": {
+    "lockSha256": "460f252c14702ac4376a11cef8083e4f395b031de0e3f39337c038b93104833a",
+    "sha256": "bc3364db89953a9e15cf4c3db2b479f1d2edf69524742ca4507e72741e13382f",
+    "version": "0.3.0"
+  },
+  "path": "advisories/macula/judas.macula-advisory.json",
+  "schema": "macula-advisory-manifest",
+  "schemaVersion": 1,
+  "sha256": "04288f1cf294c0777612f5a9cc784847000e66e19cd4fed2e14a70e660091f83",
+  "statistics": {
+    "ambiguous": 0,
+    "destinationTokens": 459,
+    "excluded": 0,
+    "groups": 350,
+    "groupsReviewed": 0,
+    "mapped": 459,
+    "missing": 0,
+    "oneToMany": 0,
+    "reviewed": 0,
+    "structurally unavailable": 0,
+    "total": 459,
+    "unresolved": 0,
+    "unusedDestination": 0
+  },
+  "upstream": {
+    "adaptation": "Structural labels and terminal identifiers extracted from Clear Bible syntax trees over SBLGNT. Destination references added. See pinned LICENSE.md.",
+    "attribution": "MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/. © 2022–2024 Biblica, Inc. https://creativecommons.org/licenses/by/4.0/",
+    "commit": "8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+    "files": {
+      "LICENSE.md": {
+        "blob": "3becb16406493d31853996281fe1ba3b7fdfaa55",
+        "sha256": "41b49a2387b628a7bc772ddfae3a8af9dd8f4d4470b27b6132f6da6c73e4a557"
+      },
+      "SBLGNT/lowfat/26-jude.xml": {
+        "blob": "994ad06c25bea093ef354e4c327555d4f9036943",
+        "sha256": "096aaad13159b9354399e640344c07f4ba52ea28e14e26db4d17c4050ee63e80"
+      }
+    },
+    "license": "CC BY 4.0",
+    "repository": "Clear-Bible/macula-greek"
+  }
+}

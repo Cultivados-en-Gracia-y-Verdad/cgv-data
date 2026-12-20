@@ -1,0 +1,40 @@
+{
+  "alignmentSha256": "ade8002f27d56585f436148c8dc17027c469bc791840d6e3cf72306af29ee1e7",
+  "attribution": "Scrivener 1894 / Maurice A. Robinson and STEPBible.org / Tyndale House Cambridge",
+  "bookId": "romanos",
+  "datasetId": "tr1894-morphology-romanos",
+  "files": [
+    {
+      "path": "morphology/TR1894/romanos.morphology.json",
+      "sha256": "809e27b586daf19f2a88f84210b368e33baa42fa176c3bafb98ba6fb1ce9d33b"
+    }
+  ],
+  "generator": "tools/export.py",
+  "inputManifestSha256": "97892a8f9ef3f3893884ead985947de571714b23534f41609470fca68cad91ad",
+  "lemmaAlternativeTokens": 14,
+  "lemmaProvider": "STEPBible-TBESG",
+  "lemmaRevision": "ed476a8ee6e3f7b3a46fc48af6c7dabc02387b1d",
+  "lemmaSource": {
+    "attribution": "STEPBible.org / Tyndale House Cambridge",
+    "changes": "Greek headwords only, NFC normalized, split and deduplicated by Robinson ID",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "path": "Lexicons/TBESG - Translators Brief lexicon of Extended Strongs for Greek - STEPBible.org CC BY.txt",
+    "repository": "https://github.com/STEPBible/STEPBible-Data"
+  },
+  "lemmaSourceSha256": "312f723d7b8ef263bbdfb0451c9b8057125804dfff390b6f8544cff2a84b57f4",
+  "license": "Public Domain (text and morphology), CC BY 4.0 (headwords)",
+  "lpfSourceCommit": "96fa157b1c1f97d33649407fbb725a95687b8405",
+  "provider": "Robinson",
+  "providerRevision": "7fd4d02c3e5adebd379ebfbc824040820dde10fc",
+  "schemaVersion": 1,
+  "sourceBookId": "romanos",
+  "sourceCommit": "cfebe5226589c883a961ffcd16414875dd867011",
+  "sourceRepository": "La-Palabra-Fiel/Biblia-LPF",
+  "textRevision": "6049a43b135ed870f843b83eb6a04764fc796678",
+  "textSha256": "f793e638dce14ad490c1e56ed98061f8f830e4a23f2a43b4ab6dafcd62a247c1",
+  "textualBasis": "TR1894",
+  "tokens": 7209,
+  "verses": 433,
+  "version": "1.0.0+cfebe5226589c883a961ffcd16414875dd867011"
+}

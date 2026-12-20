@@ -1,0 +1,6177 @@
+{
+  "alignmentSha256": "17d9f6d62670e6cd901d986d1dcb2bfb6040050728de3b323949ae2e847ca10a",
+  "bookId": "3juan",
+  "datasetId": "tr1894-morphology-3juan",
+  "lemmaProvider": "STEPBible-TBESG",
+  "lemmaRevision": "ed476a8ee6e3f7b3a46fc48af6c7dabc02387b1d",
+  "lemmaSourceSha256": "312f723d7b8ef263bbdfb0451c9b8057125804dfff390b6f8544cff2a84b57f4",
+  "lpfSourceCommit": "135fe0052d80ff7d5a1daa9ed3ca0b3cd4d868d7",
+  "provider": "Robinson",
+  "providerRevision": "7fd4d02c3e5adebd379ebfbc824040820dde10fc",
+  "schemaVersion": 1,
+  "sourceBookId": "3juan",
+  "sourceCommit": "cfebe5226589c883a961ffcd16414875dd867011",
+  "sourceRepository": "La-Palabra-Fiel/Biblia-LPF",
+  "textSha256": "025cde779f552f849e1ef630205a96a582112a66973f8cb3b2fc92c0ce8b94b5",
+  "textualBasis": "TR1894",
+  "tokens": [
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-NSM",
+      "position": 1,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.1:1",
+      "sourceTokenId": "n64001001001",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "ο",
+      "surfaceBeta": "o",
+      "trTokenId": "3JN.1.1.w001",
+      "verse": 1
+    },
+    {
+      "chapter": 1,
+      "lemma": "πρεσβύτερος",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4245G:4374",
+            "TBESG:G4245G:4375"
+          ],
+          "forms": [
+            "πρεσβύτερος"
+          ],
+          "strong": "G4245"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-NSM-C",
+      "position": 2,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.1:2",
+      "sourceTokenId": "n64001001002",
+      "strongsAll": [
+        "G4245"
+      ],
+      "surface": "πρεσβυτερος",
+      "surfaceBeta": "presbuterov",
+      "trTokenId": "3JN.1.1.w002",
+      "verse": 1
+    },
+    {
+      "chapter": 1,
+      "lemma": "Γάϊος",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1050G:1172",
+            "TBESG:G1050H:1173",
+            "TBESG:G1050I:1174",
+            "TBESG:G1050J:1175"
+          ],
+          "forms": [
+            "Γάϊος"
+          ],
+          "strong": "G1050"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-DSM",
+      "position": 3,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.1:3",
+      "sourceTokenId": "n64001001003",
+      "strongsAll": [
+        "G1050"
+      ],
+      "surface": "γαιω",
+      "surfaceBeta": "gaiw",
+      "trTokenId": "3JN.1.1.w003",
+      "verse": 1
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-DSM",
+      "position": 4,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.1:4",
+      "sourceTokenId": "n64001001004",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "τω",
+      "surfaceBeta": "tw",
+      "trTokenId": "3JN.1.1.w004",
+      "verse": 1
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀγαπητός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0027:119"
+          ],
+          "forms": [
+            "ἀγαπητός"
+          ],
+          "strong": "G27"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-DSM",
+      "position": 5,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.1:5",
+      "sourceTokenId": "n64001001005",
+      "strongsAll": [
+        "G27"
+      ],
+      "surface": "αγαπητω",
+      "surfaceBeta": "agaphtw",
+      "trTokenId": "3JN.1.1.w005",
+      "verse": 1
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὅς",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3739:3856"
+          ],
+          "forms": [
+            "ὅς"
+          ],
+          "strong": "G3739"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "R-ASM",
+      "position": 6,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.1:6",
+      "sourceTokenId": "n64001001006",
+      "strongsAll": [
+        "G3739"
+      ],
+      "surface": "ον",
+      "surfaceBeta": "on",
+      "trTokenId": "3JN.1.1.w006",
+      "verse": 1
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐγώ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1473:1605"
+          ],
+          "forms": [
+            "ἐγώ"
+          ],
+          "strong": "G1473"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-1NS",
+      "position": 7,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.1:7",
+      "sourceTokenId": "n64001001007",
+      "strongsAll": [
+        "G1473"
+      ],
+      "surface": "εγω",
+      "surfaceBeta": "egw",
+      "trTokenId": "3JN.1.1.w007",
+      "verse": 1
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀγαπάω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0025:117"
+          ],
+          "forms": [
+            "ἀγαπάω"
+          ],
+          "strong": "G25"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAI-1S",
+      "position": 8,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.1:8",
+      "sourceTokenId": "n64001001008",
+      "strongsAll": [
+        "G25"
+      ],
+      "surface": "αγαπω",
+      "surfaceBeta": "agapw",
+      "trTokenId": "3JN.1.1.w008",
+      "verse": 1
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐν",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1722:1863"
+          ],
+          "forms": [
+            "ἐν"
+          ],
+          "strong": "G1722"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 9,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.1:9",
+      "sourceTokenId": "n64001001009",
+      "strongsAll": [
+        "G1722"
+      ],
+      "surface": "εν",
+      "surfaceBeta": "en",
+      "trTokenId": "3JN.1.1.w009",
+      "verse": 1
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀλήθεια",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0225:327"
+          ],
+          "forms": [
+            "ἀλήθεια"
+          ],
+          "strong": "G225"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-DSF",
+      "position": 10,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.1:10",
+      "sourceTokenId": "n64001001010",
+      "strongsAll": [
+        "G225"
+      ],
+      "surface": "αληθεια",
+      "surfaceBeta": "alhyeia",
+      "trTokenId": "3JN.1.1.w010",
+      "verse": 1
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀγαπητός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0027:119"
+          ],
+          "forms": [
+            "ἀγαπητός"
+          ],
+          "strong": "G27"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-VSM",
+      "position": 1,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.2:1",
+      "sourceTokenId": "n64001002001",
+      "strongsAll": [
+        "G27"
+      ],
+      "surface": "αγαπητε",
+      "surfaceBeta": "agaphte",
+      "trTokenId": "3JN.1.2.w001",
+      "verse": 2
+    },
+    {
+      "chapter": 1,
+      "lemma": "περί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4012:4134"
+          ],
+          "forms": [
+            "περί"
+          ],
+          "strong": "G4012"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 2,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.2:2",
+      "sourceTokenId": "n64001002002",
+      "strongsAll": [
+        "G4012"
+      ],
+      "surface": "περι",
+      "surfaceBeta": "peri",
+      "trTokenId": "3JN.1.2.w002",
+      "verse": 2
+    },
+    {
+      "chapter": 1,
+      "lemma": "πᾶς",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3956:4074"
+          ],
+          "forms": [
+            "πᾶς"
+          ],
+          "strong": "G3956"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-GPN",
+      "position": 3,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.2:3",
+      "sourceTokenId": "n64001002003",
+      "strongsAll": [
+        "G3956"
+      ],
+      "surface": "παντων",
+      "surfaceBeta": "pantwn",
+      "trTokenId": "3JN.1.2.w003",
+      "verse": 2
+    },
+    {
+      "chapter": 1,
+      "lemma": "εὔχομαι",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2172:2314"
+          ],
+          "forms": [
+            "εὔχομαι"
+          ],
+          "strong": "G2172"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PNI-1S",
+      "position": 4,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.2:4",
+      "sourceTokenId": "n64001002004",
+      "strongsAll": [
+        "G2172"
+      ],
+      "surface": "ευχομαι",
+      "surfaceBeta": "eucomai",
+      "trTokenId": "3JN.1.2.w004",
+      "verse": 2
+    },
+    {
+      "chapter": 1,
+      "lemma": "σύ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4771:4919"
+          ],
+          "forms": [
+            "σύ"
+          ],
+          "strong": "G4771"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-2AS",
+      "position": 5,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.2:5",
+      "sourceTokenId": "n64001002005",
+      "strongsAll": [
+        "G4771"
+      ],
+      "surface": "σε",
+      "surfaceBeta": "se",
+      "trTokenId": "3JN.1.2.w005",
+      "verse": 2
+    },
+    {
+      "chapter": 1,
+      "lemma": "εὐοδόω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2137:2279"
+          ],
+          "forms": [
+            "εὐοδόω"
+          ],
+          "strong": "G2137"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PPN",
+      "position": 6,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.2:6",
+      "sourceTokenId": "n64001002006",
+      "strongsAll": [
+        "G2137"
+      ],
+      "surface": "ευοδουσθαι",
+      "surfaceBeta": "euodousyai",
+      "trTokenId": "3JN.1.2.w006",
+      "verse": 2
+    },
+    {
+      "chapter": 1,
+      "lemma": "καί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2532:2713"
+          ],
+          "forms": [
+            "καί"
+          ],
+          "strong": "G2532"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 7,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.2:7",
+      "sourceTokenId": "n64001002007",
+      "strongsAll": [
+        "G2532"
+      ],
+      "surface": "και",
+      "surfaceBeta": "kai",
+      "trTokenId": "3JN.1.2.w007",
+      "verse": 2
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὑγιαίνω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G5198:5353"
+          ],
+          "forms": [
+            "ὑγιαίνω"
+          ],
+          "strong": "G5198"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAN",
+      "position": 8,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.2:8",
+      "sourceTokenId": "n64001002008",
+      "strongsAll": [
+        "G5198"
+      ],
+      "surface": "υγιαινειν",
+      "surfaceBeta": "ugiainein",
+      "trTokenId": "3JN.1.2.w008",
+      "verse": 2
+    },
+    {
+      "chapter": 1,
+      "lemma": "καθώς",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2531:2712"
+          ],
+          "forms": [
+            "καθώς"
+          ],
+          "strong": "G2531"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "ADV",
+      "position": 9,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.2:9",
+      "sourceTokenId": "n64001002009",
+      "strongsAll": [
+        "G2531"
+      ],
+      "surface": "καθως",
+      "surfaceBeta": "kaywv",
+      "trTokenId": "3JN.1.2.w009",
+      "verse": 2
+    },
+    {
+      "chapter": 1,
+      "lemma": "εὐοδόω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2137:2279"
+          ],
+          "forms": [
+            "εὐοδόω"
+          ],
+          "strong": "G2137"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PPI-3S",
+      "position": 10,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.2:10",
+      "sourceTokenId": "n64001002010",
+      "strongsAll": [
+        "G2137"
+      ],
+      "surface": "ευοδουται",
+      "surfaceBeta": "euodoutai",
+      "trTokenId": "3JN.1.2.w010",
+      "verse": 2
+    },
+    {
+      "chapter": 1,
+      "lemma": "σύ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4771:4919"
+          ],
+          "forms": [
+            "σύ"
+          ],
+          "strong": "G4771"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-2GS",
+      "position": 11,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.2:11",
+      "sourceTokenId": "n64001002011",
+      "strongsAll": [
+        "G4771"
+      ],
+      "surface": "σου",
+      "surfaceBeta": "sou",
+      "trTokenId": "3JN.1.2.w011",
+      "verse": 2
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-NSF",
+      "position": 12,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.2:12",
+      "sourceTokenId": "n64001002012",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "η",
+      "surfaceBeta": "h",
+      "trTokenId": "3JN.1.2.w012",
+      "verse": 2
+    },
+    {
+      "chapter": 1,
+      "lemma": "ψυχή",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G5590G:5761",
+            "TBESG:G5590G:5762",
+            "TBESG:G5590G:5763",
+            "TBESG:G5590G:5764",
+            "TBESG:G5590G:5765"
+          ],
+          "forms": [
+            "ψυχή"
+          ],
+          "strong": "G5590"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-NSF",
+      "position": 13,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.2:13",
+      "sourceTokenId": "n64001002013",
+      "strongsAll": [
+        "G5590"
+      ],
+      "surface": "ψυχη",
+      "surfaceBeta": "quch",
+      "trTokenId": "3JN.1.2.w013",
+      "verse": 2
+    },
+    {
+      "chapter": 1,
+      "lemma": "χαίρω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G5463:5629"
+          ],
+          "forms": [
+            "χαίρω"
+          ],
+          "strong": "G5463"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-2AOI-1S",
+      "position": 1,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:1",
+      "sourceTokenId": "n64001003001",
+      "strongsAll": [
+        "G5463"
+      ],
+      "surface": "εχαρην",
+      "surfaceBeta": "ecarhn",
+      "trTokenId": "3JN.1.3.w001",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "γάρ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1063:1189"
+          ],
+          "forms": [
+            "γάρ"
+          ],
+          "strong": "G1063"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 2,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:2",
+      "sourceTokenId": "n64001003002",
+      "strongsAll": [
+        "G1063"
+      ],
+      "surface": "γαρ",
+      "surfaceBeta": "gar",
+      "trTokenId": "3JN.1.3.w002",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "λίαν",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3029:3231"
+          ],
+          "forms": [
+            "λίαν"
+          ],
+          "strong": "G3029"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "ADV",
+      "position": 3,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:3",
+      "sourceTokenId": "n64001003003",
+      "strongsAll": [
+        "G3029"
+      ],
+      "surface": "λιαν",
+      "surfaceBeta": "lian",
+      "trTokenId": "3JN.1.3.w003",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἔρχομαι",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2064:2206"
+          ],
+          "forms": [
+            "ἔρχομαι"
+          ],
+          "strong": "G2064"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PNP-GPM",
+      "position": 4,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:4",
+      "sourceTokenId": "n64001003004",
+      "strongsAll": [
+        "G2064"
+      ],
+      "surface": "ερχομενων",
+      "surfaceBeta": "ercomenwn",
+      "trTokenId": "3JN.1.3.w004",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀδελφός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0080:177"
+          ],
+          "forms": [
+            "ἀδελφός"
+          ],
+          "strong": "G80"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-GPM",
+      "position": 5,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:5",
+      "sourceTokenId": "n64001003005",
+      "strongsAll": [
+        "G80"
+      ],
+      "surface": "αδελφων",
+      "surfaceBeta": "adelfwn",
+      "trTokenId": "3JN.1.3.w005",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "καί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2532:2713"
+          ],
+          "forms": [
+            "καί"
+          ],
+          "strong": "G2532"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 6,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:6",
+      "sourceTokenId": "n64001003006",
+      "strongsAll": [
+        "G2532"
+      ],
+      "surface": "και",
+      "surfaceBeta": "kai",
+      "trTokenId": "3JN.1.3.w006",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "μαρτυρέω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3140:3350"
+          ],
+          "forms": [
+            "μαρτυρέω"
+          ],
+          "strong": "G3140"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAP-GPM",
+      "position": 7,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:7",
+      "sourceTokenId": "n64001003007",
+      "strongsAll": [
+        "G3140"
+      ],
+      "surface": "μαρτυρουντων",
+      "surfaceBeta": "marturountwn",
+      "trTokenId": "3JN.1.3.w007",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "σύ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4771:4919"
+          ],
+          "forms": [
+            "σύ"
+          ],
+          "strong": "G4771"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-2GS",
+      "position": 8,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:8",
+      "sourceTokenId": "n64001003008",
+      "strongsAll": [
+        "G4771"
+      ],
+      "surface": "σου",
+      "surfaceBeta": "sou",
+      "trTokenId": "3JN.1.3.w008",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-DSF",
+      "position": 9,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:9",
+      "sourceTokenId": "n64001003009",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "τη",
+      "surfaceBeta": "th",
+      "trTokenId": "3JN.1.3.w009",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀλήθεια",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0225:327"
+          ],
+          "forms": [
+            "ἀλήθεια"
+          ],
+          "strong": "G225"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-DSF",
+      "position": 10,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:10",
+      "sourceTokenId": "n64001003010",
+      "strongsAll": [
+        "G225"
+      ],
+      "surface": "αληθεια",
+      "surfaceBeta": "alhyeia",
+      "trTokenId": "3JN.1.3.w010",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "καθώς",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2531:2712"
+          ],
+          "forms": [
+            "καθώς"
+          ],
+          "strong": "G2531"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "ADV",
+      "position": 11,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:11",
+      "sourceTokenId": "n64001003011",
+      "strongsAll": [
+        "G2531"
+      ],
+      "surface": "καθως",
+      "surfaceBeta": "kaywv",
+      "trTokenId": "3JN.1.3.w011",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "σύ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4771:4919"
+          ],
+          "forms": [
+            "σύ"
+          ],
+          "strong": "G4771"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-2NS",
+      "position": 12,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:12",
+      "sourceTokenId": "n64001003012",
+      "strongsAll": [
+        "G4771"
+      ],
+      "surface": "συ",
+      "surfaceBeta": "su",
+      "trTokenId": "3JN.1.3.w012",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐν",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1722:1863"
+          ],
+          "forms": [
+            "ἐν"
+          ],
+          "strong": "G1722"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 13,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:13",
+      "sourceTokenId": "n64001003013",
+      "strongsAll": [
+        "G1722"
+      ],
+      "surface": "εν",
+      "surfaceBeta": "en",
+      "trTokenId": "3JN.1.3.w013",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀλήθεια",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0225:327"
+          ],
+          "forms": [
+            "ἀλήθεια"
+          ],
+          "strong": "G225"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-DSF",
+      "position": 14,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:14",
+      "sourceTokenId": "n64001003014",
+      "strongsAll": [
+        "G225"
+      ],
+      "surface": "αληθεια",
+      "surfaceBeta": "alhyeia",
+      "trTokenId": "3JN.1.3.w014",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "περιπατέω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4043:4165"
+          ],
+          "forms": [
+            "περιπατέω"
+          ],
+          "strong": "G4043"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAI-2S",
+      "position": 15,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.3:15",
+      "sourceTokenId": "n64001003015",
+      "strongsAll": [
+        "G4043"
+      ],
+      "surface": "περιπατεις",
+      "surfaceBeta": "peripateiv",
+      "trTokenId": "3JN.1.3.w015",
+      "verse": 3
+    },
+    {
+      "chapter": 1,
+      "lemma": "μέγας",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3173:3385"
+          ],
+          "forms": [
+            "μέγας"
+          ],
+          "strong": "G3173"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-ASF-C",
+      "position": 1,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.4:1",
+      "sourceTokenId": "n64001004001",
+      "strongsAll": [
+        "G3173"
+      ],
+      "surface": "μειζοτεραν",
+      "surfaceBeta": "meizoteran",
+      "trTokenId": "3JN.1.4.w001",
+      "verse": 4
+    },
+    {
+      "chapter": 1,
+      "lemma": "οὗτος",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3778:3896"
+          ],
+          "forms": [
+            "οὗτος"
+          ],
+          "strong": "G3778"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "D-GPN",
+      "position": 2,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.4:2",
+      "sourceTokenId": "n64001004002",
+      "strongsAll": [
+        "G3778"
+      ],
+      "surface": "τουτων",
+      "surfaceBeta": "toutwn",
+      "trTokenId": "3JN.1.4.w002",
+      "verse": 4
+    },
+    {
+      "chapter": 1,
+      "lemma": "οὐ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3756:3874"
+          ],
+          "forms": [
+            "οὐ"
+          ],
+          "strong": "G3756"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PRT-N",
+      "position": 3,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.4:3",
+      "sourceTokenId": "n64001004003",
+      "strongsAll": [
+        "G3756"
+      ],
+      "surface": "ουκ",
+      "surfaceBeta": "ouk",
+      "trTokenId": "3JN.1.4.w003",
+      "verse": 4
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἔχω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2192:2334"
+          ],
+          "forms": [
+            "ἔχω"
+          ],
+          "strong": "G2192"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAI-1S",
+      "position": 4,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.4:4",
+      "sourceTokenId": "n64001004004",
+      "strongsAll": [
+        "G2192"
+      ],
+      "surface": "εχω",
+      "surfaceBeta": "ecw",
+      "trTokenId": "3JN.1.4.w004",
+      "verse": 4
+    },
+    {
+      "chapter": 1,
+      "lemma": "χαρά",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G5479:5645"
+          ],
+          "forms": [
+            "χαρά"
+          ],
+          "strong": "G5479"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-ASF",
+      "position": 5,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.4:5",
+      "sourceTokenId": "n64001004005",
+      "strongsAll": [
+        "G5479"
+      ],
+      "surface": "χαραν",
+      "surfaceBeta": "caran",
+      "trTokenId": "3JN.1.4.w005",
+      "verse": 4
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἵνα",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2443:2600"
+          ],
+          "forms": [
+            "ἵνα"
+          ],
+          "strong": "G2443"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 6,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.4:6",
+      "sourceTokenId": "n64001004006",
+      "strongsAll": [
+        "G2443"
+      ],
+      "surface": "ινα",
+      "surfaceBeta": "ina",
+      "trTokenId": "3JN.1.4.w006",
+      "verse": 4
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀκούω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0191:290"
+          ],
+          "forms": [
+            "ἀκούω"
+          ],
+          "strong": "G191"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAS-1S",
+      "position": 7,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.4:7",
+      "sourceTokenId": "n64001004007",
+      "strongsAll": [
+        "G191"
+      ],
+      "surface": "ακουω",
+      "surfaceBeta": "akouw",
+      "trTokenId": "3JN.1.4.w007",
+      "verse": 4
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-APN",
+      "position": 8,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.4:8",
+      "sourceTokenId": "n64001004008",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "τα",
+      "surfaceBeta": "ta",
+      "trTokenId": "3JN.1.4.w008",
+      "verse": 4
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐμός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1473:1840"
+          ],
+          "forms": [
+            "ἐμός"
+          ],
+          "strong": "G1699"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "S-1SAPN",
+      "position": 9,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.4:9",
+      "sourceTokenId": "n64001004009",
+      "strongsAll": [
+        "G1699"
+      ],
+      "surface": "εμα",
+      "surfaceBeta": "ema",
+      "trTokenId": "3JN.1.4.w009",
+      "verse": 4
+    },
+    {
+      "chapter": 1,
+      "lemma": "τέκνον",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G5043:5195"
+          ],
+          "forms": [
+            "τέκνον"
+          ],
+          "strong": "G5043"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-APN",
+      "position": 10,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.4:10",
+      "sourceTokenId": "n64001004010",
+      "strongsAll": [
+        "G5043"
+      ],
+      "surface": "τεκνα",
+      "surfaceBeta": "tekna",
+      "trTokenId": "3JN.1.4.w010",
+      "verse": 4
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐν",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1722:1863"
+          ],
+          "forms": [
+            "ἐν"
+          ],
+          "strong": "G1722"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 11,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.4:11",
+      "sourceTokenId": "n64001004011",
+      "strongsAll": [
+        "G1722"
+      ],
+      "surface": "εν",
+      "surfaceBeta": "en",
+      "trTokenId": "3JN.1.4.w011",
+      "verse": 4
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀλήθεια",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0225:327"
+          ],
+          "forms": [
+            "ἀλήθεια"
+          ],
+          "strong": "G225"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-DSF",
+      "position": 12,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.4:12",
+      "sourceTokenId": "n64001004012",
+      "strongsAll": [
+        "G225"
+      ],
+      "surface": "αληθεια",
+      "surfaceBeta": "alhyeia",
+      "trTokenId": "3JN.1.4.w012",
+      "verse": 4
+    },
+    {
+      "chapter": 1,
+      "lemma": "περιπατέω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4043:4165"
+          ],
+          "forms": [
+            "περιπατέω"
+          ],
+          "strong": "G4043"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAP-APN",
+      "position": 13,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.4:13",
+      "sourceTokenId": "n64001004013",
+      "strongsAll": [
+        "G4043"
+      ],
+      "surface": "περιπατουντα",
+      "surfaceBeta": "peripatounta",
+      "trTokenId": "3JN.1.4.w013",
+      "verse": 4
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀγαπητός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0027:119"
+          ],
+          "forms": [
+            "ἀγαπητός"
+          ],
+          "strong": "G27"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-VSM",
+      "position": 1,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.5:1",
+      "sourceTokenId": "n64001005001",
+      "strongsAll": [
+        "G27"
+      ],
+      "surface": "αγαπητε",
+      "surfaceBeta": "agaphte",
+      "trTokenId": "3JN.1.5.w001",
+      "verse": 5
+    },
+    {
+      "chapter": 1,
+      "lemma": "πιστός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4103:4228"
+          ],
+          "forms": [
+            "πιστός"
+          ],
+          "strong": "G4103"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-ASN",
+      "position": 2,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.5:2",
+      "sourceTokenId": "n64001005002",
+      "strongsAll": [
+        "G4103"
+      ],
+      "surface": "πιστον",
+      "surfaceBeta": "piston",
+      "trTokenId": "3JN.1.5.w002",
+      "verse": 5
+    },
+    {
+      "chapter": 1,
+      "lemma": "ποιέω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4160G:4286",
+            "TBESG:G4160G:4287",
+            "TBESG:G4160G:4288",
+            "TBESG:G4160G:4289"
+          ],
+          "forms": [
+            "ποιέω"
+          ],
+          "strong": "G4160"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAI-2S",
+      "position": 3,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.5:3",
+      "sourceTokenId": "n64001005003",
+      "strongsAll": [
+        "G4160"
+      ],
+      "surface": "ποιεις",
+      "surfaceBeta": "poieiv",
+      "trTokenId": "3JN.1.5.w003",
+      "verse": 5
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὅς",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3739:3856"
+          ],
+          "forms": [
+            "ὅς"
+          ],
+          "strong": "G3739"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "R-ASN",
+      "position": 4,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.5:4",
+      "sourceTokenId": "n64001005004",
+      "strongsAll": [
+        "G3739"
+      ],
+      "surface": "ο",
+      "surfaceBeta": "o",
+      "trTokenId": "3JN.1.5.w004",
+      "verse": 5
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐάν",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1437:1569"
+          ],
+          "forms": [
+            "ἐάν"
+          ],
+          "strong": "G1437"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "COND",
+      "position": 5,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.5:5",
+      "sourceTokenId": "n64001005005",
+      "strongsAll": [
+        "G1437"
+      ],
+      "surface": "εαν",
+      "surfaceBeta": "ean",
+      "trTokenId": "3JN.1.5.w005",
+      "verse": 5
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐργάζομαι",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2038:2179"
+          ],
+          "forms": [
+            "ἐργάζομαι"
+          ],
+          "strong": "G2038"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-ADS-2S",
+      "position": 6,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.5:6",
+      "sourceTokenId": "n64001005006",
+      "strongsAll": [
+        "G2038"
+      ],
+      "surface": "εργαση",
+      "surfaceBeta": "ergash",
+      "trTokenId": "3JN.1.5.w006",
+      "verse": 5
+    },
+    {
+      "chapter": 1,
+      "lemma": "εἰς",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1519:1659"
+          ],
+          "forms": [
+            "εἰς"
+          ],
+          "strong": "G1519"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 7,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.5:7",
+      "sourceTokenId": "n64001005007",
+      "strongsAll": [
+        "G1519"
+      ],
+      "surface": "εις",
+      "surfaceBeta": "eiv",
+      "trTokenId": "3JN.1.5.w007",
+      "verse": 5
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-APM",
+      "position": 8,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.5:8",
+      "sourceTokenId": "n64001005008",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "τους",
+      "surfaceBeta": "touv",
+      "trTokenId": "3JN.1.5.w008",
+      "verse": 5
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀδελφός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0080:177"
+          ],
+          "forms": [
+            "ἀδελφός"
+          ],
+          "strong": "G80"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-APM",
+      "position": 9,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.5:9",
+      "sourceTokenId": "n64001005009",
+      "strongsAll": [
+        "G80"
+      ],
+      "surface": "αδελφους",
+      "surfaceBeta": "adelfouv",
+      "trTokenId": "3JN.1.5.w009",
+      "verse": 5
+    },
+    {
+      "chapter": 1,
+      "lemma": "καί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2532:2713"
+          ],
+          "forms": [
+            "καί"
+          ],
+          "strong": "G2532"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 10,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.5:10",
+      "sourceTokenId": "n64001005010",
+      "strongsAll": [
+        "G2532"
+      ],
+      "surface": "και",
+      "surfaceBeta": "kai",
+      "trTokenId": "3JN.1.5.w010",
+      "verse": 5
+    },
+    {
+      "chapter": 1,
+      "lemma": "εἰς",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1519:1659"
+          ],
+          "forms": [
+            "εἰς"
+          ],
+          "strong": "G1519"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 11,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.5:11",
+      "sourceTokenId": "n64001005011",
+      "strongsAll": [
+        "G1519"
+      ],
+      "surface": "εις",
+      "surfaceBeta": "eiv",
+      "trTokenId": "3JN.1.5.w011",
+      "verse": 5
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-APM",
+      "position": 12,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.5:12",
+      "sourceTokenId": "n64001005012",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "τους",
+      "surfaceBeta": "touv",
+      "trTokenId": "3JN.1.5.w012",
+      "verse": 5
+    },
+    {
+      "chapter": 1,
+      "lemma": "ξένος",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3581:3695"
+          ],
+          "forms": [
+            "ξένος"
+          ],
+          "strong": "G3581"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-APM",
+      "position": 13,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.5:13",
+      "sourceTokenId": "n64001005013",
+      "strongsAll": [
+        "G3581"
+      ],
+      "surface": "ξενους",
+      "surfaceBeta": "xenouv",
+      "trTokenId": "3JN.1.5.w013",
+      "verse": 5
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὅς",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3739:3856"
+          ],
+          "forms": [
+            "ὅς"
+          ],
+          "strong": "G3739"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "R-NPM",
+      "position": 1,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.6:1",
+      "sourceTokenId": "n64001006001",
+      "strongsAll": [
+        "G3739"
+      ],
+      "surface": "οι",
+      "surfaceBeta": "oi",
+      "trTokenId": "3JN.1.6.w001",
+      "verse": 6
+    },
+    {
+      "chapter": 1,
+      "lemma": "μαρτυρέω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3140:3350"
+          ],
+          "forms": [
+            "μαρτυρέω"
+          ],
+          "strong": "G3140"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-AAI-3P",
+      "position": 2,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.6:2",
+      "sourceTokenId": "n64001006002",
+      "strongsAll": [
+        "G3140"
+      ],
+      "surface": "εμαρτυρησαν",
+      "surfaceBeta": "emarturhsan",
+      "trTokenId": "3JN.1.6.w002",
+      "verse": 6
+    },
+    {
+      "chapter": 1,
+      "lemma": "σύ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4771:4919"
+          ],
+          "forms": [
+            "σύ"
+          ],
+          "strong": "G4771"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-2GS",
+      "position": 3,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.6:3",
+      "sourceTokenId": "n64001006003",
+      "strongsAll": [
+        "G4771"
+      ],
+      "surface": "σου",
+      "surfaceBeta": "sou",
+      "trTokenId": "3JN.1.6.w003",
+      "verse": 6
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-DSF",
+      "position": 4,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.6:4",
+      "sourceTokenId": "n64001006004",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "τη",
+      "surfaceBeta": "th",
+      "trTokenId": "3JN.1.6.w004",
+      "verse": 6
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀγάπη",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0026:118"
+          ],
+          "forms": [
+            "ἀγάπη"
+          ],
+          "strong": "G26"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-DSF",
+      "position": 5,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.6:5",
+      "sourceTokenId": "n64001006005",
+      "strongsAll": [
+        "G26"
+      ],
+      "surface": "αγαπη",
+      "surfaceBeta": "agaph",
+      "trTokenId": "3JN.1.6.w005",
+      "verse": 6
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐνώπιον",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1799:1940"
+          ],
+          "forms": [
+            "ἐνώπιον"
+          ],
+          "strong": "G1799"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 6,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.6:6",
+      "sourceTokenId": "n64001006006",
+      "strongsAll": [
+        "G1799"
+      ],
+      "surface": "ενωπιον",
+      "surfaceBeta": "enwpion",
+      "trTokenId": "3JN.1.6.w006",
+      "verse": 6
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐκκλησία",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1577:1717"
+          ],
+          "forms": [
+            "ἐκκλησία"
+          ],
+          "strong": "G1577"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-GSF",
+      "position": 7,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.6:7",
+      "sourceTokenId": "n64001006007",
+      "strongsAll": [
+        "G1577"
+      ],
+      "surface": "εκκλησιας",
+      "surfaceBeta": "ekklhsiav",
+      "trTokenId": "3JN.1.6.w007",
+      "verse": 6
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὅς",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3739:3856"
+          ],
+          "forms": [
+            "ὅς"
+          ],
+          "strong": "G3739"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "R-APM",
+      "position": 8,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.6:8",
+      "sourceTokenId": "n64001006008",
+      "strongsAll": [
+        "G3739"
+      ],
+      "surface": "ους",
+      "surfaceBeta": "ouv",
+      "trTokenId": "3JN.1.6.w008",
+      "verse": 6
+    },
+    {
+      "chapter": 1,
+      "lemma": "καλῶς",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2573:2763"
+          ],
+          "forms": [
+            "καλῶς"
+          ],
+          "strong": "G2573"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "ADV",
+      "position": 9,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.6:9",
+      "sourceTokenId": "n64001006009",
+      "strongsAll": [
+        "G2573"
+      ],
+      "surface": "καλως",
+      "surfaceBeta": "kalwv",
+      "trTokenId": "3JN.1.6.w009",
+      "verse": 6
+    },
+    {
+      "chapter": 1,
+      "lemma": "ποιέω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4160G:4286",
+            "TBESG:G4160G:4287",
+            "TBESG:G4160G:4288",
+            "TBESG:G4160G:4289"
+          ],
+          "forms": [
+            "ποιέω"
+          ],
+          "strong": "G4160"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-FAI-2S",
+      "position": 10,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.6:10",
+      "sourceTokenId": "n64001006010",
+      "strongsAll": [
+        "G4160"
+      ],
+      "surface": "ποιησεις",
+      "surfaceBeta": "poihseiv",
+      "trTokenId": "3JN.1.6.w010",
+      "verse": 6
+    },
+    {
+      "chapter": 1,
+      "lemma": "προπέμπω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4311:4441"
+          ],
+          "forms": [
+            "προπέμπω"
+          ],
+          "strong": "G4311"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-AAP-NSM",
+      "position": 11,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.6:11",
+      "sourceTokenId": "n64001006011",
+      "strongsAll": [
+        "G4311"
+      ],
+      "surface": "προπεμψας",
+      "surfaceBeta": "propemqav",
+      "trTokenId": "3JN.1.6.w011",
+      "verse": 6
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀξίως",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0516:624"
+          ],
+          "forms": [
+            "ἀξίως"
+          ],
+          "strong": "G516"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "ADV",
+      "position": 12,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.6:12",
+      "sourceTokenId": "n64001006012",
+      "strongsAll": [
+        "G516"
+      ],
+      "surface": "αξιως",
+      "surfaceBeta": "axiwv",
+      "trTokenId": "3JN.1.6.w012",
+      "verse": 6
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-GSM",
+      "position": 13,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.6:13",
+      "sourceTokenId": "n64001006013",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "του",
+      "surfaceBeta": "tou",
+      "trTokenId": "3JN.1.6.w013",
+      "verse": 6
+    },
+    {
+      "chapter": 1,
+      "lemma": "θεός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2316:2465"
+          ],
+          "forms": [
+            "θεός"
+          ],
+          "strong": "G2316"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-GSM",
+      "position": 14,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.6:14",
+      "sourceTokenId": "n64001006014",
+      "strongsAll": [
+        "G2316"
+      ],
+      "surface": "θεου",
+      "surfaceBeta": "yeou",
+      "trTokenId": "3JN.1.6.w014",
+      "verse": 6
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὑπέρ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G5228:5383"
+          ],
+          "forms": [
+            "ὑπέρ"
+          ],
+          "strong": "G5228"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 1,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.7:1",
+      "sourceTokenId": "n64001007001",
+      "strongsAll": [
+        "G5228"
+      ],
+      "surface": "υπερ",
+      "surfaceBeta": "uper",
+      "trTokenId": "3JN.1.7.w001",
+      "verse": 7
+    },
+    {
+      "chapter": 1,
+      "lemma": "γάρ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1063:1189"
+          ],
+          "forms": [
+            "γάρ"
+          ],
+          "strong": "G1063"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 2,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.7:2",
+      "sourceTokenId": "n64001007002",
+      "strongsAll": [
+        "G1063"
+      ],
+      "surface": "γαρ",
+      "surfaceBeta": "gar",
+      "trTokenId": "3JN.1.7.w002",
+      "verse": 7
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-GSN",
+      "position": 3,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.7:3",
+      "sourceTokenId": "n64001007003",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "του",
+      "surfaceBeta": "tou",
+      "trTokenId": "3JN.1.7.w003",
+      "verse": 7
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὄνομα",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3686:3802"
+          ],
+          "forms": [
+            "ὄνομα"
+          ],
+          "strong": "G3686"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-GSN",
+      "position": 4,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.7:4",
+      "sourceTokenId": "n64001007004",
+      "strongsAll": [
+        "G3686"
+      ],
+      "surface": "ονοματος",
+      "surfaceBeta": "onomatov",
+      "trTokenId": "3JN.1.7.w004",
+      "verse": 7
+    },
+    {
+      "chapter": 1,
+      "lemma": "αὐτός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0846:958"
+          ],
+          "forms": [
+            "αὐτός"
+          ],
+          "strong": "G846"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-GSM",
+      "position": 5,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.7:5",
+      "sourceTokenId": "n64001007005",
+      "strongsAll": [
+        "G846"
+      ],
+      "surface": "αυτου",
+      "surfaceBeta": "autou",
+      "trTokenId": "3JN.1.7.w005",
+      "verse": 7
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐξέρχομαι",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1831:1972"
+          ],
+          "forms": [
+            "ἐξέρχομαι"
+          ],
+          "strong": "G1831"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-2AAI-3P",
+      "position": 6,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.7:6",
+      "sourceTokenId": "n64001007006",
+      "strongsAll": [
+        "G1831"
+      ],
+      "surface": "εξηλθον",
+      "surfaceBeta": "exhlyon",
+      "trTokenId": "3JN.1.7.w006",
+      "verse": 7
+    },
+    {
+      "chapter": 1,
+      "lemma": "μηδείς",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3367:3480"
+          ],
+          "forms": [
+            "μηδείς"
+          ],
+          "strong": "G3367"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-ASN-N",
+      "position": 7,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.7:7",
+      "sourceTokenId": "n64001007007",
+      "strongsAll": [
+        "G3367"
+      ],
+      "surface": "μηδεν",
+      "surfaceBeta": "mhden",
+      "trTokenId": "3JN.1.7.w007",
+      "verse": 7
+    },
+    {
+      "chapter": 1,
+      "lemma": "λαμβάνω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2983:3181"
+          ],
+          "forms": [
+            "λαμβάνω"
+          ],
+          "strong": "G2983"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAP-NPM",
+      "position": 8,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.7:8",
+      "sourceTokenId": "n64001007008",
+      "strongsAll": [
+        "G2983"
+      ],
+      "surface": "λαμβανοντες",
+      "surfaceBeta": "lambanontev",
+      "trTokenId": "3JN.1.7.w008",
+      "verse": 7
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀπό",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0575:683"
+          ],
+          "forms": [
+            "ἀπό"
+          ],
+          "strong": "G575"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 9,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.7:9",
+      "sourceTokenId": "n64001007009",
+      "strongsAll": [
+        "G575"
+      ],
+      "surface": "απο",
+      "surfaceBeta": "apo",
+      "trTokenId": "3JN.1.7.w009",
+      "verse": 7
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-GPN",
+      "position": 10,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.7:10",
+      "sourceTokenId": "n64001007010",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "των",
+      "surfaceBeta": "twn",
+      "trTokenId": "3JN.1.7.w010",
+      "verse": 7
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἔθνος",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:H1471G:1616"
+          ],
+          "forms": [
+            "ἔθνος"
+          ],
+          "strong": "G1484"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-GPN",
+      "position": 11,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.7:11",
+      "sourceTokenId": "n64001007011",
+      "strongsAll": [
+        "G1484"
+      ],
+      "surface": "εθνων",
+      "surfaceBeta": "eynwn",
+      "trTokenId": "3JN.1.7.w011",
+      "verse": 7
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐγώ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1473:1605"
+          ],
+          "forms": [
+            "ἐγώ"
+          ],
+          "strong": "G1473"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-1NP",
+      "position": 1,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.8:1",
+      "sourceTokenId": "n64001008001",
+      "strongsAll": [
+        "G1473"
+      ],
+      "surface": "ημεις",
+      "surfaceBeta": "hmeiv",
+      "trTokenId": "3JN.1.8.w001",
+      "verse": 8
+    },
+    {
+      "chapter": 1,
+      "lemma": "οὖν",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3767:3885"
+          ],
+          "forms": [
+            "οὖν"
+          ],
+          "strong": "G3767"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 2,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.8:2",
+      "sourceTokenId": "n64001008002",
+      "strongsAll": [
+        "G3767"
+      ],
+      "surface": "ουν",
+      "surfaceBeta": "oun",
+      "trTokenId": "3JN.1.8.w002",
+      "verse": 8
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὀφείλω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3784:3902"
+          ],
+          "forms": [
+            "ὀφείλω"
+          ],
+          "strong": "G3784"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAI-1P",
+      "position": 3,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.8:3",
+      "sourceTokenId": "n64001008003",
+      "strongsAll": [
+        "G3784"
+      ],
+      "surface": "οφειλομεν",
+      "surfaceBeta": "ofeilomen",
+      "trTokenId": "3JN.1.8.w003",
+      "verse": 8
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀπολαμβάνω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0618:726"
+          ],
+          "forms": [
+            "ἀπολαμβάνω"
+          ],
+          "strong": "G618"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAN",
+      "position": 4,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.8:4",
+      "sourceTokenId": "n64001008004",
+      "strongsAll": [
+        "G618"
+      ],
+      "surface": "απολαμβανειν",
+      "surfaceBeta": "apolambanein",
+      "trTokenId": "3JN.1.8.w004",
+      "verse": 8
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-APM",
+      "position": 5,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.8:5",
+      "sourceTokenId": "n64001008005",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "τους",
+      "surfaceBeta": "touv",
+      "trTokenId": "3JN.1.8.w005",
+      "verse": 8
+    },
+    {
+      "chapter": 1,
+      "lemma": "τοιοῦτος",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G5108:5263"
+          ],
+          "forms": [
+            "τοιοῦτος"
+          ],
+          "strong": "G5108"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "D-APM",
+      "position": 6,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.8:6",
+      "sourceTokenId": "n64001008006",
+      "strongsAll": [
+        "G5108"
+      ],
+      "surface": "τοιουτους",
+      "surfaceBeta": "toioutouv",
+      "trTokenId": "3JN.1.8.w006",
+      "verse": 8
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἵνα",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2443:2600"
+          ],
+          "forms": [
+            "ἵνα"
+          ],
+          "strong": "G2443"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 7,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.8:7",
+      "sourceTokenId": "n64001008007",
+      "strongsAll": [
+        "G2443"
+      ],
+      "surface": "ινα",
+      "surfaceBeta": "ina",
+      "trTokenId": "3JN.1.8.w007",
+      "verse": 8
+    },
+    {
+      "chapter": 1,
+      "lemma": "συνεργός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4904:5056"
+          ],
+          "forms": [
+            "συνεργός"
+          ],
+          "strong": "G4904"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-NPM",
+      "position": 8,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.8:8",
+      "sourceTokenId": "n64001008008",
+      "strongsAll": [
+        "G4904"
+      ],
+      "surface": "συνεργοι",
+      "surfaceBeta": "sunergoi",
+      "trTokenId": "3JN.1.8.w008",
+      "verse": 8
+    },
+    {
+      "chapter": 1,
+      "lemma": "γίνομαι",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1096:1227"
+          ],
+          "forms": [
+            "γίνομαι"
+          ],
+          "strong": "G1096"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PNS-1P",
+      "position": 9,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.8:9",
+      "sourceTokenId": "n64001008009",
+      "strongsAll": [
+        "G1096"
+      ],
+      "surface": "γινωμεθα",
+      "surfaceBeta": "ginwmeya",
+      "trTokenId": "3JN.1.8.w009",
+      "verse": 8
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-DSF",
+      "position": 10,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.8:10",
+      "sourceTokenId": "n64001008010",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "τη",
+      "surfaceBeta": "th",
+      "trTokenId": "3JN.1.8.w010",
+      "verse": 8
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀλήθεια",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0225:327"
+          ],
+          "forms": [
+            "ἀλήθεια"
+          ],
+          "strong": "G225"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-DSF",
+      "position": 11,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.8:11",
+      "sourceTokenId": "n64001008011",
+      "strongsAll": [
+        "G225"
+      ],
+      "surface": "αληθεια",
+      "surfaceBeta": "alhyeia",
+      "trTokenId": "3JN.1.8.w011",
+      "verse": 8
+    },
+    {
+      "chapter": 1,
+      "lemma": "γράφω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1125:1256"
+          ],
+          "forms": [
+            "γράφω"
+          ],
+          "strong": "G1125"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-AAI-1S",
+      "position": 1,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.9:1",
+      "sourceTokenId": "n64001009001",
+      "strongsAll": [
+        "G1125"
+      ],
+      "surface": "εγραψα",
+      "surfaceBeta": "egraqa",
+      "trTokenId": "3JN.1.9.w001",
+      "verse": 9
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-DSF",
+      "position": 2,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.9:2",
+      "sourceTokenId": "n64001009002",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "τη",
+      "surfaceBeta": "th",
+      "trTokenId": "3JN.1.9.w002",
+      "verse": 9
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐκκλησία",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1577:1717"
+          ],
+          "forms": [
+            "ἐκκλησία"
+          ],
+          "strong": "G1577"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-DSF",
+      "position": 3,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.9:3",
+      "sourceTokenId": "n64001009003",
+      "strongsAll": [
+        "G1577"
+      ],
+      "surface": "εκκλησια",
+      "surfaceBeta": "ekklhsia",
+      "trTokenId": "3JN.1.9.w003",
+      "verse": 9
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀλλά",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0235:337"
+          ],
+          "forms": [
+            "ἀλλά"
+          ],
+          "strong": "G235"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 4,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.9:4",
+      "sourceTokenId": "n64001009004",
+      "strongsAll": [
+        "G235"
+      ],
+      "surface": "αλλ",
+      "surfaceBeta": "all",
+      "trTokenId": "3JN.1.9.w004",
+      "verse": 9
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-NSM",
+      "position": 5,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.9:5",
+      "sourceTokenId": "n64001009005",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "ο",
+      "surfaceBeta": "o",
+      "trTokenId": "3JN.1.9.w005",
+      "verse": 9
+    },
+    {
+      "chapter": 1,
+      "lemma": "φιλοπρωτεύω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G5383:5545"
+          ],
+          "forms": [
+            "φιλοπρωτεύω"
+          ],
+          "strong": "G5383"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAP-NSM",
+      "position": 6,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.9:6",
+      "sourceTokenId": "n64001009006",
+      "strongsAll": [
+        "G5383"
+      ],
+      "surface": "φιλοπρωτευων",
+      "surfaceBeta": "filoprwteuwn",
+      "trTokenId": "3JN.1.9.w006",
+      "verse": 9
+    },
+    {
+      "chapter": 1,
+      "lemma": "αὐτός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0846:958"
+          ],
+          "forms": [
+            "αὐτός"
+          ],
+          "strong": "G846"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-GPF",
+      "position": 7,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.9:7",
+      "sourceTokenId": "n64001009007",
+      "strongsAll": [
+        "G846"
+      ],
+      "surface": "αυτων",
+      "surfaceBeta": "autwn",
+      "trTokenId": "3JN.1.9.w007",
+      "verse": 9
+    },
+    {
+      "chapter": 1,
+      "lemma": "Διοτρεφής",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1361:1493"
+          ],
+          "forms": [
+            "Διοτρεφής"
+          ],
+          "strong": "G1361"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-NSM",
+      "position": 8,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.9:8",
+      "sourceTokenId": "n64001009008",
+      "strongsAll": [
+        "G1361"
+      ],
+      "surface": "διοτρεφης",
+      "surfaceBeta": "diotrefhv",
+      "trTokenId": "3JN.1.9.w008",
+      "verse": 9
+    },
+    {
+      "chapter": 1,
+      "lemma": "οὐ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3756:3874"
+          ],
+          "forms": [
+            "οὐ"
+          ],
+          "strong": "G3756"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PRT-N",
+      "position": 9,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.9:9",
+      "sourceTokenId": "n64001009009",
+      "strongsAll": [
+        "G3756"
+      ],
+      "surface": "ουκ",
+      "surfaceBeta": "ouk",
+      "trTokenId": "3JN.1.9.w009",
+      "verse": 9
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐπιδέχομαι",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1926:2067"
+          ],
+          "forms": [
+            "ἐπιδέχομαι"
+          ],
+          "strong": "G1926"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PNI-3S",
+      "position": 10,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.9:10",
+      "sourceTokenId": "n64001009010",
+      "strongsAll": [
+        "G1926"
+      ],
+      "surface": "επιδεχεται",
+      "surfaceBeta": "epidecetai",
+      "trTokenId": "3JN.1.9.w010",
+      "verse": 9
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐγώ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1473:1605"
+          ],
+          "forms": [
+            "ἐγώ"
+          ],
+          "strong": "G1473"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-1AP",
+      "position": 11,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.9:11",
+      "sourceTokenId": "n64001009011",
+      "strongsAll": [
+        "G1473"
+      ],
+      "surface": "ημας",
+      "surfaceBeta": "hmav",
+      "trTokenId": "3JN.1.9.w011",
+      "verse": 9
+    },
+    {
+      "chapter": 1,
+      "lemma": "διά",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1223:1355"
+          ],
+          "forms": [
+            "διά"
+          ],
+          "strong": "G1223"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 1,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:1",
+      "sourceTokenId": "n64001010001",
+      "strongsAll": [
+        "G1223"
+      ],
+      "surface": "δια",
+      "surfaceBeta": "dia",
+      "trTokenId": "3JN.1.10.w001",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "οὗτος",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3778:3896"
+          ],
+          "forms": [
+            "οὗτος"
+          ],
+          "strong": "G3778"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "D-ASN",
+      "position": 2,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:2",
+      "sourceTokenId": "n64001010002",
+      "strongsAll": [
+        "G3778"
+      ],
+      "surface": "τουτο",
+      "surfaceBeta": "touto",
+      "trTokenId": "3JN.1.10.w002",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐάν",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1437:1569"
+          ],
+          "forms": [
+            "ἐάν"
+          ],
+          "strong": "G1437"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "COND",
+      "position": 3,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:3",
+      "sourceTokenId": "n64001010003",
+      "strongsAll": [
+        "G1437"
+      ],
+      "surface": "εαν",
+      "surfaceBeta": "ean",
+      "trTokenId": "3JN.1.10.w003",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἔρχομαι",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2064:2206"
+          ],
+          "forms": [
+            "ἔρχομαι"
+          ],
+          "strong": "G2064"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-2AAS-1S",
+      "position": 4,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:4",
+      "sourceTokenId": "n64001010004",
+      "strongsAll": [
+        "G2064"
+      ],
+      "surface": "ελθω",
+      "surfaceBeta": "elyw",
+      "trTokenId": "3JN.1.10.w004",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὑπομιμνήσκω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G5279:5435"
+          ],
+          "forms": [
+            "ὑπομιμνήσκω"
+          ],
+          "strong": "G5279"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-FAI-1S",
+      "position": 5,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:5",
+      "sourceTokenId": "n64001010005",
+      "strongsAll": [
+        "G5279"
+      ],
+      "surface": "υπομνησω",
+      "surfaceBeta": "upomnhsw",
+      "trTokenId": "3JN.1.10.w005",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "αὐτός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0846:958"
+          ],
+          "forms": [
+            "αὐτός"
+          ],
+          "strong": "G846"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-GSM",
+      "position": 6,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:6",
+      "sourceTokenId": "n64001010006",
+      "strongsAll": [
+        "G846"
+      ],
+      "surface": "αυτου",
+      "surfaceBeta": "autou",
+      "trTokenId": "3JN.1.10.w006",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-APN",
+      "position": 7,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:7",
+      "sourceTokenId": "n64001010007",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "τα",
+      "surfaceBeta": "ta",
+      "trTokenId": "3JN.1.10.w007",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἔργον",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2041:2182"
+          ],
+          "forms": [
+            "ἔργον"
+          ],
+          "strong": "G2041"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-APN",
+      "position": 8,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:8",
+      "sourceTokenId": "n64001010008",
+      "strongsAll": [
+        "G2041"
+      ],
+      "surface": "εργα",
+      "surfaceBeta": "erga",
+      "trTokenId": "3JN.1.10.w008",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὅς",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3739:3856"
+          ],
+          "forms": [
+            "ὅς"
+          ],
+          "strong": "G3739"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "R-APN",
+      "position": 9,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:9",
+      "sourceTokenId": "n64001010009",
+      "strongsAll": [
+        "G3739"
+      ],
+      "surface": "α",
+      "surfaceBeta": "a",
+      "trTokenId": "3JN.1.10.w009",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ποιέω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4160G:4286",
+            "TBESG:G4160G:4287",
+            "TBESG:G4160G:4288",
+            "TBESG:G4160G:4289"
+          ],
+          "forms": [
+            "ποιέω"
+          ],
+          "strong": "G4160"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAI-3S",
+      "position": 10,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:10",
+      "sourceTokenId": "n64001010010",
+      "strongsAll": [
+        "G4160"
+      ],
+      "surface": "ποιει",
+      "surfaceBeta": "poiei",
+      "trTokenId": "3JN.1.10.w010",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "λόγος",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3056:3258"
+          ],
+          "forms": [
+            "λόγος"
+          ],
+          "strong": "G3056"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-DPM",
+      "position": 11,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:11",
+      "sourceTokenId": "n64001010011",
+      "strongsAll": [
+        "G3056"
+      ],
+      "surface": "λογοις",
+      "surfaceBeta": "logoiv",
+      "trTokenId": "3JN.1.10.w011",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "πονηρός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4190:4319"
+          ],
+          "forms": [
+            "πονηρός"
+          ],
+          "strong": "G4190"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-DPM",
+      "position": 12,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:12",
+      "sourceTokenId": "n64001010012",
+      "strongsAll": [
+        "G4190"
+      ],
+      "surface": "πονηροις",
+      "surfaceBeta": "ponhroiv",
+      "trTokenId": "3JN.1.10.w012",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "φλυαρέω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G5396:5558"
+          ],
+          "forms": [
+            "φλυαρέω"
+          ],
+          "strong": "G5396"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAP-NSM",
+      "position": 13,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:13",
+      "sourceTokenId": "n64001010013",
+      "strongsAll": [
+        "G5396"
+      ],
+      "surface": "φλυαρων",
+      "surfaceBeta": "fluarwn",
+      "trTokenId": "3JN.1.10.w013",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐγώ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1473:1605"
+          ],
+          "forms": [
+            "ἐγώ"
+          ],
+          "strong": "G1473"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-1AP",
+      "position": 14,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:14",
+      "sourceTokenId": "n64001010014",
+      "strongsAll": [
+        "G1473"
+      ],
+      "surface": "ημας",
+      "surfaceBeta": "hmav",
+      "trTokenId": "3JN.1.10.w014",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "καί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2532:2713"
+          ],
+          "forms": [
+            "καί"
+          ],
+          "strong": "G2532"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 15,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:15",
+      "sourceTokenId": "n64001010015",
+      "strongsAll": [
+        "G2532"
+      ],
+      "surface": "και",
+      "surfaceBeta": "kai",
+      "trTokenId": "3JN.1.10.w015",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "μή",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3361:3474"
+          ],
+          "forms": [
+            "μή"
+          ],
+          "strong": "G3361"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PRT-N",
+      "position": 16,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:16",
+      "sourceTokenId": "n64001010016",
+      "strongsAll": [
+        "G3361"
+      ],
+      "surface": "μη",
+      "surfaceBeta": "mh",
+      "trTokenId": "3JN.1.10.w016",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀρκέω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0714:823"
+          ],
+          "forms": [
+            "ἀρκέω"
+          ],
+          "strong": "G714"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PPP-NSM",
+      "position": 17,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:17",
+      "sourceTokenId": "n64001010017",
+      "strongsAll": [
+        "G714"
+      ],
+      "surface": "αρκουμενος",
+      "surfaceBeta": "arkoumenov",
+      "trTokenId": "3JN.1.10.w017",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐπί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1909:2050"
+          ],
+          "forms": [
+            "ἐπί"
+          ],
+          "strong": "G1909"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 18,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:18",
+      "sourceTokenId": "n64001010018",
+      "strongsAll": [
+        "G1909"
+      ],
+      "surface": "επι",
+      "surfaceBeta": "epi",
+      "trTokenId": "3JN.1.10.w018",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "οὗτος",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3778:3896"
+          ],
+          "forms": [
+            "οὗτος"
+          ],
+          "strong": "G3778"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "D-DPN",
+      "position": 19,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:19",
+      "sourceTokenId": "n64001010019",
+      "strongsAll": [
+        "G3778"
+      ],
+      "surface": "τουτοις",
+      "surfaceBeta": "toutoiv",
+      "trTokenId": "3JN.1.10.w019",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "οὔτε",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3777:3895"
+          ],
+          "forms": [
+            "οὔτε"
+          ],
+          "strong": "G3777"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ-N",
+      "position": 20,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:20",
+      "sourceTokenId": "n64001010020",
+      "strongsAll": [
+        "G3777"
+      ],
+      "surface": "ουτε",
+      "surfaceBeta": "oute",
+      "trTokenId": "3JN.1.10.w020",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "αὐτός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0846:958"
+          ],
+          "forms": [
+            "αὐτός"
+          ],
+          "strong": "G846"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-NSM",
+      "position": 21,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:21",
+      "sourceTokenId": "n64001010021",
+      "strongsAll": [
+        "G846"
+      ],
+      "surface": "αυτος",
+      "surfaceBeta": "autov",
+      "trTokenId": "3JN.1.10.w021",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐπιδέχομαι",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1926:2067"
+          ],
+          "forms": [
+            "ἐπιδέχομαι"
+          ],
+          "strong": "G1926"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PNI-3S",
+      "position": 22,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:22",
+      "sourceTokenId": "n64001010022",
+      "strongsAll": [
+        "G1926"
+      ],
+      "surface": "επιδεχεται",
+      "surfaceBeta": "epidecetai",
+      "trTokenId": "3JN.1.10.w022",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-APM",
+      "position": 23,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:23",
+      "sourceTokenId": "n64001010023",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "τους",
+      "surfaceBeta": "touv",
+      "trTokenId": "3JN.1.10.w023",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀδελφός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0080:177"
+          ],
+          "forms": [
+            "ἀδελφός"
+          ],
+          "strong": "G80"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-APM",
+      "position": 24,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:24",
+      "sourceTokenId": "n64001010024",
+      "strongsAll": [
+        "G80"
+      ],
+      "surface": "αδελφους",
+      "surfaceBeta": "adelfouv",
+      "trTokenId": "3JN.1.10.w024",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "καί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2532:2713"
+          ],
+          "forms": [
+            "καί"
+          ],
+          "strong": "G2532"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 25,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:25",
+      "sourceTokenId": "n64001010025",
+      "strongsAll": [
+        "G2532"
+      ],
+      "surface": "και",
+      "surfaceBeta": "kai",
+      "trTokenId": "3JN.1.10.w025",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-APM",
+      "position": 26,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:26",
+      "sourceTokenId": "n64001010026",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "τους",
+      "surfaceBeta": "touv",
+      "trTokenId": "3JN.1.10.w026",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "βούλομαι",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1014:1136"
+          ],
+          "forms": [
+            "βούλομαι"
+          ],
+          "strong": "G1014"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PNP-APM",
+      "position": 27,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:27",
+      "sourceTokenId": "n64001010027",
+      "strongsAll": [
+        "G1014"
+      ],
+      "surface": "βουλομενους",
+      "surfaceBeta": "boulomenouv",
+      "trTokenId": "3JN.1.10.w027",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "κωλύω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2967:3163"
+          ],
+          "forms": [
+            "κωλύω"
+          ],
+          "strong": "G2967"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAI-3S",
+      "position": 28,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:28",
+      "sourceTokenId": "n64001010028",
+      "strongsAll": [
+        "G2967"
+      ],
+      "surface": "κωλυει",
+      "surfaceBeta": "kwluei",
+      "trTokenId": "3JN.1.10.w028",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "καί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2532:2713"
+          ],
+          "forms": [
+            "καί"
+          ],
+          "strong": "G2532"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 29,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:29",
+      "sourceTokenId": "n64001010029",
+      "strongsAll": [
+        "G2532"
+      ],
+      "surface": "και",
+      "surfaceBeta": "kai",
+      "trTokenId": "3JN.1.10.w029",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐκ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1537:1677"
+          ],
+          "forms": [
+            "ἐκ"
+          ],
+          "strong": "G1537"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 30,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:30",
+      "sourceTokenId": "n64001010030",
+      "strongsAll": [
+        "G1537"
+      ],
+      "surface": "εκ",
+      "surfaceBeta": "ek",
+      "trTokenId": "3JN.1.10.w030",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-GSF",
+      "position": 31,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:31",
+      "sourceTokenId": "n64001010031",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "της",
+      "surfaceBeta": "thv",
+      "trTokenId": "3JN.1.10.w031",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐκκλησία",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1577:1717"
+          ],
+          "forms": [
+            "ἐκκλησία"
+          ],
+          "strong": "G1577"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-GSF",
+      "position": 32,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:32",
+      "sourceTokenId": "n64001010032",
+      "strongsAll": [
+        "G1577"
+      ],
+      "surface": "εκκλησιας",
+      "surfaceBeta": "ekklhsiav",
+      "trTokenId": "3JN.1.10.w032",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐκβάλλω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1544:1684"
+          ],
+          "forms": [
+            "ἐκβάλλω"
+          ],
+          "strong": "G1544"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAI-3S",
+      "position": 33,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.10:33",
+      "sourceTokenId": "n64001010033",
+      "strongsAll": [
+        "G1544"
+      ],
+      "surface": "εκβαλλει",
+      "surfaceBeta": "ekballei",
+      "trTokenId": "3JN.1.10.w033",
+      "verse": 10
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀγαπητός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0027:119"
+          ],
+          "forms": [
+            "ἀγαπητός"
+          ],
+          "strong": "G27"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-VSM",
+      "position": 1,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:1",
+      "sourceTokenId": "n64001011001",
+      "strongsAll": [
+        "G27"
+      ],
+      "surface": "αγαπητε",
+      "surfaceBeta": "agaphte",
+      "trTokenId": "3JN.1.11.w001",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "μή",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3361:3474"
+          ],
+          "forms": [
+            "μή"
+          ],
+          "strong": "G3361"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PRT-N",
+      "position": 2,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:2",
+      "sourceTokenId": "n64001011002",
+      "strongsAll": [
+        "G3361"
+      ],
+      "surface": "μη",
+      "surfaceBeta": "mh",
+      "trTokenId": "3JN.1.11.w002",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "μιμέομαι",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3401:3514"
+          ],
+          "forms": [
+            "μιμέομαι"
+          ],
+          "strong": "G3401"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PNM-2S",
+      "position": 3,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:3",
+      "sourceTokenId": "n64001011003",
+      "strongsAll": [
+        "G3401"
+      ],
+      "surface": "μιμου",
+      "surfaceBeta": "mimou",
+      "trTokenId": "3JN.1.11.w003",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-ASN",
+      "position": 4,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:4",
+      "sourceTokenId": "n64001011004",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "το",
+      "surfaceBeta": "to",
+      "trTokenId": "3JN.1.11.w004",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "κακός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2556G:2743",
+            "TBESG:G2556G:2744"
+          ],
+          "forms": [
+            "κακός"
+          ],
+          "strong": "G2556"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-ASN",
+      "position": 5,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:5",
+      "sourceTokenId": "n64001011005",
+      "strongsAll": [
+        "G2556"
+      ],
+      "surface": "κακον",
+      "surfaceBeta": "kakon",
+      "trTokenId": "3JN.1.11.w005",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀλλά",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0235:337"
+          ],
+          "forms": [
+            "ἀλλά"
+          ],
+          "strong": "G235"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 6,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:6",
+      "sourceTokenId": "n64001011006",
+      "strongsAll": [
+        "G235"
+      ],
+      "surface": "αλλα",
+      "surfaceBeta": "alla",
+      "trTokenId": "3JN.1.11.w006",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-ASN",
+      "position": 7,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:7",
+      "sourceTokenId": "n64001011007",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "το",
+      "surfaceBeta": "to",
+      "trTokenId": "3JN.1.11.w007",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀγαθός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0018:110"
+          ],
+          "forms": [
+            "ἀγαθός"
+          ],
+          "strong": "G18"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-ASN",
+      "position": 8,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:8",
+      "sourceTokenId": "n64001011008",
+      "strongsAll": [
+        "G18"
+      ],
+      "surface": "αγαθον",
+      "surfaceBeta": "agayon",
+      "trTokenId": "3JN.1.11.w008",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-NSM",
+      "position": 9,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:9",
+      "sourceTokenId": "n64001011009",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "ο",
+      "surfaceBeta": "o",
+      "trTokenId": "3JN.1.11.w009",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀγαθοποιέω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0015:107"
+          ],
+          "forms": [
+            "ἀγαθοποιέω"
+          ],
+          "strong": "G15"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAP-NSM",
+      "position": 10,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:10",
+      "sourceTokenId": "n64001011010",
+      "strongsAll": [
+        "G15"
+      ],
+      "surface": "αγαθοποιων",
+      "surfaceBeta": "agayopoiwn",
+      "trTokenId": "3JN.1.11.w010",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐκ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1537:1677"
+          ],
+          "forms": [
+            "ἐκ"
+          ],
+          "strong": "G1537"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 11,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:11",
+      "sourceTokenId": "n64001011011",
+      "strongsAll": [
+        "G1537"
+      ],
+      "surface": "εκ",
+      "surfaceBeta": "ek",
+      "trTokenId": "3JN.1.11.w011",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-GSM",
+      "position": 12,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:12",
+      "sourceTokenId": "n64001011012",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "του",
+      "surfaceBeta": "tou",
+      "trTokenId": "3JN.1.11.w012",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "θεός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2316:2465"
+          ],
+          "forms": [
+            "θεός"
+          ],
+          "strong": "G2316"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-GSM",
+      "position": 13,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:13",
+      "sourceTokenId": "n64001011013",
+      "strongsAll": [
+        "G2316"
+      ],
+      "surface": "θεου",
+      "surfaceBeta": "yeou",
+      "trTokenId": "3JN.1.11.w013",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "εἰμί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1510:1650"
+          ],
+          "forms": [
+            "εἰμί"
+          ],
+          "strong": "G1510"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAI-3S",
+      "position": 14,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:14",
+      "sourceTokenId": "n64001011014",
+      "strongsAll": [
+        "G1510"
+      ],
+      "surface": "εστιν",
+      "surfaceBeta": "estin",
+      "trTokenId": "3JN.1.11.w014",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-NSM",
+      "position": 15,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:15",
+      "sourceTokenId": "n64001011015",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "ο",
+      "surfaceBeta": "o",
+      "trTokenId": "3JN.1.11.w015",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "δέ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1161:1293"
+          ],
+          "forms": [
+            "δέ"
+          ],
+          "strong": "G1161"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 16,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:16",
+      "sourceTokenId": "n64001011016",
+      "strongsAll": [
+        "G1161"
+      ],
+      "surface": "δε",
+      "surfaceBeta": "de",
+      "trTokenId": "3JN.1.11.w016",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "κακοποιέω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2554:2741"
+          ],
+          "forms": [
+            "κακοποιέω"
+          ],
+          "strong": "G2554"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAP-NSM",
+      "position": 17,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:17",
+      "sourceTokenId": "n64001011017",
+      "strongsAll": [
+        "G2554"
+      ],
+      "surface": "κακοποιων",
+      "surfaceBeta": "kakopoiwn",
+      "trTokenId": "3JN.1.11.w017",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "οὐ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3756:3874"
+          ],
+          "forms": [
+            "οὐ"
+          ],
+          "strong": "G3756"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PRT-N",
+      "position": 18,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:18",
+      "sourceTokenId": "n64001011018",
+      "strongsAll": [
+        "G3756"
+      ],
+      "surface": "ουχ",
+      "surfaceBeta": "ouc",
+      "trTokenId": "3JN.1.11.w018",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁράω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1492H:3824",
+            "TBESG:G1492H:3825"
+          ],
+          "forms": [
+            "ὁράω"
+          ],
+          "strong": "G3708"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-RAI-3S-ATT",
+      "position": 19,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:19",
+      "sourceTokenId": "n64001011019",
+      "strongsAll": [
+        "G3708"
+      ],
+      "surface": "εωρακεν",
+      "surfaceBeta": "ewraken",
+      "trTokenId": "3JN.1.11.w019",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-ASM",
+      "position": 20,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:20",
+      "sourceTokenId": "n64001011020",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "τον",
+      "surfaceBeta": "ton",
+      "trTokenId": "3JN.1.11.w020",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "θεός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2316:2465"
+          ],
+          "forms": [
+            "θεός"
+          ],
+          "strong": "G2316"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-ASM",
+      "position": 21,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.11:21",
+      "sourceTokenId": "n64001011021",
+      "strongsAll": [
+        "G2316"
+      ],
+      "surface": "θεον",
+      "surfaceBeta": "yeon",
+      "trTokenId": "3JN.1.11.w021",
+      "verse": 11
+    },
+    {
+      "chapter": 1,
+      "lemma": "Δημήτριος",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1216:1348"
+          ],
+          "forms": [
+            "Δημήτριος"
+          ],
+          "strong": "G1216"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-DSM",
+      "position": 1,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:1",
+      "sourceTokenId": "n64001012001",
+      "strongsAll": [
+        "G1216"
+      ],
+      "surface": "δημητριω",
+      "surfaceBeta": "dhmhtriw",
+      "trTokenId": "3JN.1.12.w001",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "μαρτυρέω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3140:3350"
+          ],
+          "forms": [
+            "μαρτυρέω"
+          ],
+          "strong": "G3140"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-RPI-3S",
+      "position": 2,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:2",
+      "sourceTokenId": "n64001012002",
+      "strongsAll": [
+        "G3140"
+      ],
+      "surface": "μεμαρτυρηται",
+      "surfaceBeta": "memarturhtai",
+      "trTokenId": "3JN.1.12.w002",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὑπό",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G5259G:5414",
+            "TBESG:G5259G:5415"
+          ],
+          "forms": [
+            "ὑπό"
+          ],
+          "strong": "G5259"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 3,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:3",
+      "sourceTokenId": "n64001012003",
+      "strongsAll": [
+        "G5259"
+      ],
+      "surface": "υπο",
+      "surfaceBeta": "upo",
+      "trTokenId": "3JN.1.12.w003",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "πᾶς",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3956:4074"
+          ],
+          "forms": [
+            "πᾶς"
+          ],
+          "strong": "G3956"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-GPM",
+      "position": 4,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:4",
+      "sourceTokenId": "n64001012004",
+      "strongsAll": [
+        "G3956"
+      ],
+      "surface": "παντων",
+      "surfaceBeta": "pantwn",
+      "trTokenId": "3JN.1.12.w004",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "καί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2532:2713"
+          ],
+          "forms": [
+            "καί"
+          ],
+          "strong": "G2532"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 5,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:5",
+      "sourceTokenId": "n64001012005",
+      "strongsAll": [
+        "G2532"
+      ],
+      "surface": "και",
+      "surfaceBeta": "kai",
+      "trTokenId": "3JN.1.12.w005",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὑπό",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G5259G:5414",
+            "TBESG:G5259G:5415"
+          ],
+          "forms": [
+            "ὑπό"
+          ],
+          "strong": "G5259"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 6,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:6",
+      "sourceTokenId": "n64001012006",
+      "strongsAll": [
+        "G5259"
+      ],
+      "surface": "υπ",
+      "surfaceBeta": "up",
+      "trTokenId": "3JN.1.12.w006",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "αὐτός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0846:958"
+          ],
+          "forms": [
+            "αὐτός"
+          ],
+          "strong": "G846"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-GSF",
+      "position": 7,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:7",
+      "sourceTokenId": "n64001012007",
+      "strongsAll": [
+        "G846"
+      ],
+      "surface": "αυτης",
+      "surfaceBeta": "authv",
+      "trTokenId": "3JN.1.12.w007",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-GSF",
+      "position": 8,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:8",
+      "sourceTokenId": "n64001012008",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "της",
+      "surfaceBeta": "thv",
+      "trTokenId": "3JN.1.12.w008",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀλήθεια",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0225:327"
+          ],
+          "forms": [
+            "ἀλήθεια"
+          ],
+          "strong": "G225"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-GSF",
+      "position": 9,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:9",
+      "sourceTokenId": "n64001012009",
+      "strongsAll": [
+        "G225"
+      ],
+      "surface": "αληθειας",
+      "surfaceBeta": "alhyeiav",
+      "trTokenId": "3JN.1.12.w009",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "καί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2532:2713"
+          ],
+          "forms": [
+            "καί"
+          ],
+          "strong": "G2532"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 10,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:10",
+      "sourceTokenId": "n64001012010",
+      "strongsAll": [
+        "G2532"
+      ],
+      "surface": "και",
+      "surfaceBeta": "kai",
+      "trTokenId": "3JN.1.12.w010",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐγώ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1473:1605"
+          ],
+          "forms": [
+            "ἐγώ"
+          ],
+          "strong": "G1473"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-1NP",
+      "position": 11,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:11",
+      "sourceTokenId": "n64001012011",
+      "strongsAll": [
+        "G1473"
+      ],
+      "surface": "ημεις",
+      "surfaceBeta": "hmeiv",
+      "trTokenId": "3JN.1.12.w011",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "δέ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1161:1293"
+          ],
+          "forms": [
+            "δέ"
+          ],
+          "strong": "G1161"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 12,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:12",
+      "sourceTokenId": "n64001012012",
+      "strongsAll": [
+        "G1161"
+      ],
+      "surface": "δε",
+      "surfaceBeta": "de",
+      "trTokenId": "3JN.1.12.w012",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "μαρτυρέω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3140:3350"
+          ],
+          "forms": [
+            "μαρτυρέω"
+          ],
+          "strong": "G3140"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAI-1P",
+      "position": 13,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:13",
+      "sourceTokenId": "n64001012013",
+      "strongsAll": [
+        "G3140"
+      ],
+      "surface": "μαρτυρουμεν",
+      "surfaceBeta": "marturoumen",
+      "trTokenId": "3JN.1.12.w013",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "καί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2532:2713"
+          ],
+          "forms": [
+            "καί"
+          ],
+          "strong": "G2532"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 14,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:14",
+      "sourceTokenId": "n64001012014",
+      "strongsAll": [
+        "G2532"
+      ],
+      "surface": "και",
+      "surfaceBeta": "kai",
+      "trTokenId": "3JN.1.12.w014",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "εἴδω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1492H:1630",
+            "TBESG:G1492H:1631",
+            "TBESG:G1492H:1632"
+          ],
+          "forms": [
+            "εἴδω"
+          ],
+          "strong": "G1492"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-RAI-2P",
+      "position": 15,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:15",
+      "sourceTokenId": "n64001012015",
+      "strongsAll": [
+        "G1492"
+      ],
+      "surface": "οιδατε",
+      "surfaceBeta": "oidate",
+      "trTokenId": "3JN.1.12.w015",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὅτι",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3754G:3871",
+            "TBESG:G3754G:3872"
+          ],
+          "forms": [
+            "ὅτι"
+          ],
+          "strong": "G3754"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 16,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:16",
+      "sourceTokenId": "n64001012016",
+      "strongsAll": [
+        "G3754"
+      ],
+      "surface": "οτι",
+      "surfaceBeta": "oti",
+      "trTokenId": "3JN.1.12.w016",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-NSF",
+      "position": 17,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:17",
+      "sourceTokenId": "n64001012017",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "η",
+      "surfaceBeta": "h",
+      "trTokenId": "3JN.1.12.w017",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "μαρτυρία",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3141:3351"
+          ],
+          "forms": [
+            "μαρτυρία"
+          ],
+          "strong": "G3141"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-NSF",
+      "position": 18,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:18",
+      "sourceTokenId": "n64001012018",
+      "strongsAll": [
+        "G3141"
+      ],
+      "surface": "μαρτυρια",
+      "surfaceBeta": "marturia",
+      "trTokenId": "3JN.1.12.w018",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐγώ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1473:1605"
+          ],
+          "forms": [
+            "ἐγώ"
+          ],
+          "strong": "G1473"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-1GP",
+      "position": 19,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:19",
+      "sourceTokenId": "n64001012019",
+      "strongsAll": [
+        "G1473"
+      ],
+      "surface": "ημων",
+      "surfaceBeta": "hmwn",
+      "trTokenId": "3JN.1.12.w019",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀληθής",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0227:329"
+          ],
+          "forms": [
+            "ἀληθής"
+          ],
+          "strong": "G227"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-NSF",
+      "position": 20,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:20",
+      "sourceTokenId": "n64001012020",
+      "strongsAll": [
+        "G227"
+      ],
+      "surface": "αληθης",
+      "surfaceBeta": "alhyhv",
+      "trTokenId": "3JN.1.12.w020",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "εἰμί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1510:1650"
+          ],
+          "forms": [
+            "εἰμί"
+          ],
+          "strong": "G1510"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAI-3S",
+      "position": 21,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.12:21",
+      "sourceTokenId": "n64001012021",
+      "strongsAll": [
+        "G1510"
+      ],
+      "surface": "εστιν",
+      "surfaceBeta": "estin",
+      "trTokenId": "3JN.1.12.w021",
+      "verse": 12
+    },
+    {
+      "chapter": 1,
+      "lemma": "πολύς",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4183:4312"
+          ],
+          "forms": [
+            "πολύς"
+          ],
+          "strong": "G4183"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-APN",
+      "position": 1,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.13:1",
+      "sourceTokenId": "n64001013001",
+      "strongsAll": [
+        "G4183"
+      ],
+      "surface": "πολλα",
+      "surfaceBeta": "polla",
+      "trTokenId": "3JN.1.13.w001",
+      "verse": 13
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἔχω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2192:2334"
+          ],
+          "forms": [
+            "ἔχω"
+          ],
+          "strong": "G2192"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-IAI-1S",
+      "position": 2,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.13:2",
+      "sourceTokenId": "n64001013002",
+      "strongsAll": [
+        "G2192"
+      ],
+      "surface": "ειχον",
+      "surfaceBeta": "eicon",
+      "trTokenId": "3JN.1.13.w002",
+      "verse": 13
+    },
+    {
+      "chapter": 1,
+      "lemma": "γράφω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1125:1256"
+          ],
+          "forms": [
+            "γράφω"
+          ],
+          "strong": "G1125"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAN",
+      "position": 3,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.13:3",
+      "sourceTokenId": "n64001013003",
+      "strongsAll": [
+        "G1125"
+      ],
+      "surface": "γραφειν",
+      "surfaceBeta": "grafein",
+      "trTokenId": "3JN.1.13.w003",
+      "verse": 13
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀλλά",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0235:337"
+          ],
+          "forms": [
+            "ἀλλά"
+          ],
+          "strong": "G235"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 4,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.13:4",
+      "sourceTokenId": "n64001013004",
+      "strongsAll": [
+        "G235"
+      ],
+      "surface": "αλλ",
+      "surfaceBeta": "all",
+      "trTokenId": "3JN.1.13.w004",
+      "verse": 13
+    },
+    {
+      "chapter": 1,
+      "lemma": "οὐ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3756:3874"
+          ],
+          "forms": [
+            "οὐ"
+          ],
+          "strong": "G3756"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PRT-N",
+      "position": 5,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.13:5",
+      "sourceTokenId": "n64001013005",
+      "strongsAll": [
+        "G3756"
+      ],
+      "surface": "ου",
+      "surfaceBeta": "ou",
+      "trTokenId": "3JN.1.13.w005",
+      "verse": 13
+    },
+    {
+      "chapter": 1,
+      "lemma": "θέλω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2309:2458"
+          ],
+          "forms": [
+            "θέλω"
+          ],
+          "strong": "G2309"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAI-1S",
+      "position": 6,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.13:6",
+      "sourceTokenId": "n64001013006",
+      "strongsAll": [
+        "G2309"
+      ],
+      "surface": "θελω",
+      "surfaceBeta": "yelw",
+      "trTokenId": "3JN.1.13.w006",
+      "verse": 13
+    },
+    {
+      "chapter": 1,
+      "lemma": "διά",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1223:1355"
+          ],
+          "forms": [
+            "διά"
+          ],
+          "strong": "G1223"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 7,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.13:7",
+      "sourceTokenId": "n64001013007",
+      "strongsAll": [
+        "G1223"
+      ],
+      "surface": "δια",
+      "surfaceBeta": "dia",
+      "trTokenId": "3JN.1.13.w007",
+      "verse": 13
+    },
+    {
+      "chapter": 1,
+      "lemma": "μέλαν",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3188:3400"
+          ],
+          "forms": [
+            "μέλαν"
+          ],
+          "strong": "G3188"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-GSN",
+      "position": 8,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.13:8",
+      "sourceTokenId": "n64001013008",
+      "strongsAll": [
+        "G3188"
+      ],
+      "surface": "μελανος",
+      "surfaceBeta": "melanov",
+      "trTokenId": "3JN.1.13.w008",
+      "verse": 13
+    },
+    {
+      "chapter": 1,
+      "lemma": "καί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2532:2713"
+          ],
+          "forms": [
+            "καί"
+          ],
+          "strong": "G2532"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 9,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.13:9",
+      "sourceTokenId": "n64001013009",
+      "strongsAll": [
+        "G2532"
+      ],
+      "surface": "και",
+      "surfaceBeta": "kai",
+      "trTokenId": "3JN.1.13.w009",
+      "verse": 13
+    },
+    {
+      "chapter": 1,
+      "lemma": "κάλαμος",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2563:2751"
+          ],
+          "forms": [
+            "κάλαμος"
+          ],
+          "strong": "G2563"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-GSM",
+      "position": 10,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.13:10",
+      "sourceTokenId": "n64001013010",
+      "strongsAll": [
+        "G2563"
+      ],
+      "surface": "καλαμου",
+      "surfaceBeta": "kalamou",
+      "trTokenId": "3JN.1.13.w010",
+      "verse": 13
+    },
+    {
+      "chapter": 1,
+      "lemma": "σύ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4771:4919"
+          ],
+          "forms": [
+            "σύ"
+          ],
+          "strong": "G4771"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-2DS",
+      "position": 11,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.13:11",
+      "sourceTokenId": "n64001013011",
+      "strongsAll": [
+        "G4771"
+      ],
+      "surface": "σοι",
+      "surfaceBeta": "soi",
+      "trTokenId": "3JN.1.13.w011",
+      "verse": 13
+    },
+    {
+      "chapter": 1,
+      "lemma": "γράφω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1125:1256"
+          ],
+          "forms": [
+            "γράφω"
+          ],
+          "strong": "G1125"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-AAN",
+      "position": 12,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.13:12",
+      "sourceTokenId": "n64001013012",
+      "strongsAll": [
+        "G1125"
+      ],
+      "surface": "γραψαι",
+      "surfaceBeta": "graqai",
+      "trTokenId": "3JN.1.13.w012",
+      "verse": 13
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἐλπίζω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1679:1820"
+          ],
+          "forms": [
+            "ἐλπίζω"
+          ],
+          "strong": "G1679"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PAI-1S",
+      "position": 1,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:1",
+      "sourceTokenId": "n64001014001",
+      "strongsAll": [
+        "G1679"
+      ],
+      "surface": "ελπιζω",
+      "surfaceBeta": "elpizw",
+      "trTokenId": "3JN.1.14.w001",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "δέ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1161:1293"
+          ],
+          "forms": [
+            "δέ"
+          ],
+          "strong": "G1161"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 2,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:2",
+      "sourceTokenId": "n64001014002",
+      "strongsAll": [
+        "G1161"
+      ],
+      "surface": "δε",
+      "surfaceBeta": "de",
+      "trTokenId": "3JN.1.14.w002",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "εὐθέως",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2112:2254"
+          ],
+          "forms": [
+            "εὐθέως"
+          ],
+          "strong": "G2112"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "ADV",
+      "position": 3,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:3",
+      "sourceTokenId": "n64001014003",
+      "strongsAll": [
+        "G2112"
+      ],
+      "surface": "ευθεως",
+      "surfaceBeta": "euyewv",
+      "trTokenId": "3JN.1.14.w003",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁράω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1492H:3824",
+            "TBESG:G1492H:3825"
+          ],
+          "forms": [
+            "ὁράω"
+          ],
+          "strong": "G3708"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-2AAN",
+      "position": 4,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:4",
+      "sourceTokenId": "n64001014004",
+      "strongsAll": [
+        "G3708"
+      ],
+      "surface": "ιδειν",
+      "surfaceBeta": "idein",
+      "trTokenId": "3JN.1.14.w004",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "σύ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4771:4919"
+          ],
+          "forms": [
+            "σύ"
+          ],
+          "strong": "G4771"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-2AS",
+      "position": 5,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:5",
+      "sourceTokenId": "n64001014005",
+      "strongsAll": [
+        "G4771"
+      ],
+      "surface": "σε",
+      "surfaceBeta": "se",
+      "trTokenId": "3JN.1.14.w005",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "καί",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2532:2713"
+          ],
+          "forms": [
+            "καί"
+          ],
+          "strong": "G2532"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "CONJ",
+      "position": 6,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:6",
+      "sourceTokenId": "n64001014006",
+      "strongsAll": [
+        "G2532"
+      ],
+      "surface": "και",
+      "surfaceBeta": "kai",
+      "trTokenId": "3JN.1.14.w006",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "στόμα",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4750:4898"
+          ],
+          "forms": [
+            "στόμα"
+          ],
+          "strong": "G4750"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-ASN",
+      "position": 7,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:7",
+      "sourceTokenId": "n64001014007",
+      "strongsAll": [
+        "G4750"
+      ],
+      "surface": "στομα",
+      "surfaceBeta": "stoma",
+      "trTokenId": "3JN.1.14.w007",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "πρός",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4314:4444"
+          ],
+          "forms": [
+            "πρός"
+          ],
+          "strong": "G4314"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 8,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:8",
+      "sourceTokenId": "n64001014008",
+      "strongsAll": [
+        "G4314"
+      ],
+      "surface": "προς",
+      "surfaceBeta": "prov",
+      "trTokenId": "3JN.1.14.w008",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "στόμα",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4750:4898"
+          ],
+          "forms": [
+            "στόμα"
+          ],
+          "strong": "G4750"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-ASN",
+      "position": 9,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:9",
+      "sourceTokenId": "n64001014009",
+      "strongsAll": [
+        "G4750"
+      ],
+      "surface": "στομα",
+      "surfaceBeta": "stoma",
+      "trTokenId": "3JN.1.14.w009",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "λαλέω",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2980:3178"
+          ],
+          "forms": [
+            "λαλέω"
+          ],
+          "strong": "G2980"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-FAI-1P",
+      "position": 10,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:10",
+      "sourceTokenId": "n64001014010",
+      "strongsAll": [
+        "G2980"
+      ],
+      "surface": "λαλησομεν",
+      "surfaceBeta": "lalhsomen",
+      "trTokenId": "3JN.1.14.w010",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "εἰρήνη",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G1515:1655"
+          ],
+          "forms": [
+            "εἰρήνη"
+          ],
+          "strong": "G1515"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-NSF",
+      "position": 11,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:11",
+      "sourceTokenId": "n64001014011",
+      "strongsAll": [
+        "G1515"
+      ],
+      "surface": "ειρηνη",
+      "surfaceBeta": "eirhnh",
+      "trTokenId": "3JN.1.14.w011",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "σύ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4771:4919"
+          ],
+          "forms": [
+            "σύ"
+          ],
+          "strong": "G4771"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-2DS",
+      "position": 12,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:12",
+      "sourceTokenId": "n64001014012",
+      "strongsAll": [
+        "G4771"
+      ],
+      "surface": "σοι",
+      "surfaceBeta": "soi",
+      "trTokenId": "3JN.1.14.w012",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀσπάζομαι",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0782:894"
+          ],
+          "forms": [
+            "ἀσπάζομαι"
+          ],
+          "strong": "G782"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PNI-3P",
+      "position": 13,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:13",
+      "sourceTokenId": "n64001014013",
+      "strongsAll": [
+        "G782"
+      ],
+      "surface": "ασπαζονται",
+      "surfaceBeta": "aspazontai",
+      "trTokenId": "3JN.1.14.w013",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "σύ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G4771:4919"
+          ],
+          "forms": [
+            "σύ"
+          ],
+          "strong": "G4771"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "P-2AS",
+      "position": 14,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:14",
+      "sourceTokenId": "n64001014014",
+      "strongsAll": [
+        "G4771"
+      ],
+      "surface": "σε",
+      "surfaceBeta": "se",
+      "trTokenId": "3JN.1.14.w014",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-NPM",
+      "position": 15,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:15",
+      "sourceTokenId": "n64001014015",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "οι",
+      "surfaceBeta": "oi",
+      "trTokenId": "3JN.1.14.w015",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "φίλος",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G5384:5546"
+          ],
+          "forms": [
+            "φίλος"
+          ],
+          "strong": "G5384"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-NPM",
+      "position": 16,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:16",
+      "sourceTokenId": "n64001014016",
+      "strongsAll": [
+        "G5384"
+      ],
+      "surface": "φιλοι",
+      "surfaceBeta": "filoi",
+      "trTokenId": "3JN.1.14.w016",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "ἀσπάζομαι",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G0782:894"
+          ],
+          "forms": [
+            "ἀσπάζομαι"
+          ],
+          "strong": "G782"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "V-PNM-2S",
+      "position": 17,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:17",
+      "sourceTokenId": "n64001014017",
+      "strongsAll": [
+        "G782"
+      ],
+      "surface": "ασπαζου",
+      "surfaceBeta": "aspazou",
+      "trTokenId": "3JN.1.14.w017",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὁ",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3588:3702"
+          ],
+          "forms": [
+            "ὁ"
+          ],
+          "strong": "G3588"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "T-APM",
+      "position": 18,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:18",
+      "sourceTokenId": "n64001014018",
+      "strongsAll": [
+        "G3588"
+      ],
+      "surface": "τους",
+      "surfaceBeta": "touv",
+      "trTokenId": "3JN.1.14.w018",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "φίλος",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G5384:5546"
+          ],
+          "forms": [
+            "φίλος"
+          ],
+          "strong": "G5384"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "A-APM",
+      "position": 19,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:19",
+      "sourceTokenId": "n64001014019",
+      "strongsAll": [
+        "G5384"
+      ],
+      "surface": "φιλους",
+      "surfaceBeta": "filouv",
+      "trTokenId": "3JN.1.14.w019",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "κατά",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G2596:2787"
+          ],
+          "forms": [
+            "κατά"
+          ],
+          "strong": "G2596"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "PREP",
+      "position": 20,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:20",
+      "sourceTokenId": "n64001014020",
+      "strongsAll": [
+        "G2596"
+      ],
+      "surface": "κατ",
+      "surfaceBeta": "kat",
+      "trTokenId": "3JN.1.14.w020",
+      "verse": 14
+    },
+    {
+      "chapter": 1,
+      "lemma": "ὄνομα",
+      "lemmaComponents": [
+        {
+          "evidenceIds": [
+            "TBESG:G3686:3802"
+          ],
+          "forms": [
+            "ὄνομα"
+          ],
+          "strong": "G3686"
+        }
+      ],
+      "lemmaHasAlternatives": false,
+      "morph": "N-ASN",
+      "position": 21,
+      "reconciliation": "exact",
+      "sourceLocator": "source/greek/TR1894/robinson-parsed/3JO.UTR:3JN.1.14:21",
+      "sourceTokenId": "n64001014021",
+      "strongsAll": [
+        "G3686"
+      ],
+      "surface": "ονομα",
+      "surfaceBeta": "onoma",
+      "trTokenId": "3JN.1.14.w021",
+      "verse": 14
+    }
+  ],
+  "version": "1.0.0+cfebe5226589c883a961ffcd16414875dd867011"
+}

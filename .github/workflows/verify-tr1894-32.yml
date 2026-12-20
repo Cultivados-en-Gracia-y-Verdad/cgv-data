@@ -1,0 +1,66 @@
+name: Verify TR1894 publication 32
+on:
+  push:
+    branches: [codex/verify-tr1894-32]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - run: |
+          python3 - <<'PYTHON'
+          import hashlib,json,subprocess
+          def git(*args):
+              return subprocess.check_output(['git',*args])
+          base='e556f6b955287b7b27d918ba4f0b3d981ecf5e32'
+          head='ba048980f1772d01a0038a4de12b8f77fc4f23f8'
+          def blob(path):
+              return git('show',head+':'+path)
+          def digest(path):
+              return hashlib.sha256(blob(path)).hexdigest()
+          assert git('rev-parse',head+'^').decode().strip()==base
+          paths=set()
+          for book,n in dict(romanos=7209,filipenses=1641,tito=665,filemon=340,**{'1juan':2187,'2juan':249,'3juan':219,'judas':454}).items():
+              stem='morphology/TR1894/'+book+'.morphology'
+              path=stem+'.json'
+              manifest=stem+'.manifest.json'
+              paths.update(['A\t'+path,'A\t'+manifest])
+              info=json.loads(blob(manifest))
+              data=json.loads(blob(path))
+              assert info['files']==[dict(path=path,sha256=digest(path))]
+              assert info['schemaVersion']==1 and info['datasetId']=='tr1894-morphology-'+book
+              assert info['sourceCommit']=='cfebe5226589c883a961ffcd16414875dd867011'
+              assert info['sourceRepository']=='La-Palabra-Fiel/Biblia-LPF'
+              assert info['version']=='1.0.0+'+info['sourceCommit']
+              assert info['bookId']==book and info['textualBasis']=='TR1894' and info['provider']=='Robinson'
+              assert info['providerRevision']=='7fd4d02c3e5adebd379ebfbc824040820dde10fc'
+              assert info['lemmaProvider']=='STEPBible-TBESG' and info['lemmaRevision']=='ed476a8ee6e3f7b3a46fc48af6c7dabc02387b1d'
+              assert info['lemmaSourceSha256']=='312f723d7b8ef263bbdfb0451c9b8057125804dfff390b6f8544cff2a84b57f4'
+              assert info['lemmaSource']['license']=='CC BY 4.0' and 'STEPBible.org' in info['lemmaSource']['attribution']
+              assert 'Public Domain' in info['license']
+              alignment='bibles/LBF/alignments/'+book+'.alignment.json'
+              assert info['textSha256']==digest('bibles/LBF/'+book+'.lbf.md') and info['alignmentSha256']==digest(alignment)
+              a=json.loads(blob(alignment))
+              assert a['sourceCommit']==info['lpfSourceCommit']
+              ids={i for link in a['links'] for u in link['units'] for i in u.get('canonicalSourceTokenIds',u['sourceTokenIds'])}
+              tokens=data.pop('tokens')
+              assert all(info[k]==v for k,v in data.items())
+              assert len(tokens)==info['tokens']==n==len(ids)
+              assert [t['sourceTokenId'] for t in tokens]==sorted(ids)
+              assert len({(t['chapter'],t['verse']) for t in tokens})==info['verses']
+              assert sum(t['lemmaHasAlternatives'] for t in tokens)==info['lemmaAlternativeTokens']
+              for t in tokens:
+                  assert t['surface'] and t['morph'] and t['lemma'] and t['strongsAll']
+                  assert [c['strong'] for c in t['lemmaComponents']]==t['strongsAll']
+                  assert all(c['forms'] and c['evidenceIds'] for c in t['lemmaComponents'])
+                  assert t['lemma']==' + '.join(', '.join(c['forms']) for c in t['lemmaComponents'])
+              print(book,n)
+          assert set(git('diff','--name-status',base,head).decode().splitlines())==paths
+          print('Verified all 16 additions against unchanged LPF and alignment')
+          PYTHON

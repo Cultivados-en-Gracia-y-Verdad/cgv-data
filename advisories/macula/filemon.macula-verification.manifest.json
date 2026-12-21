@@ -1,14 +1,14 @@
 {
-  "advisorySha256": "a4f7549cde47cb8ed7e4e4993ab118c9a23d437e34f9004e574fc28796d82776",
+  "advisorySha256": "3ee7e95ea150685ebbdf79f2b4e76dc8777e4c1e39f8cb60a4bd83da2a566dea",
   "approval": null,
   "attribution": "MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/. © 2022–2024 Biblica, Inc. https://creativecommons.org/licenses/by/4.0/",
-  "binding": "8493cfb3c2ac89d41fe79f6ba0f4a7f4ba39a230560494ec82b4dfebe5f22813",
+  "binding": "e7fee18f036eef78905eb0f190ca9556e86a3f8e79a70ef19289e535da1aa7f9",
   "blockingCases": 0,
   "book": "filemon",
   "cases": 23,
-  "checkedRevision": "37e6054430a0167508abc5d0cf2b514f654b777b",
+  "checkedRevision": "e11b9e376a6b77ec91719162496912bf4a0c9488",
   "dataset": "macula-verification/filemon",
-  "evidenceSha256": "ef9575f6a7f47be1007079a505fb3fc1554845f21f5073a69e9404994a010de1",
+  "evidenceSha256": "843b2993306c4cd88f840900fca7754b15b9c7222d0e415aed752db0b51d4862",
   "exclusions": [
     {
       "publishedCode": "RA----APN-",
@@ -41,13 +41,13 @@
   ],
   "finished": true,
   "generator": {
-    "sha256": "778f9c9d998115c6487b3f1c141c78b4fbd47e77a6ec649ffe508bc06dbd81bd",
-    "version": "1.0.0"
+    "sha256": "4bc0aa69ba5861f2ff6d5d04d5f53ae285e8618a2dabab7d439f6a91adc0d1d0",
+    "version": "1.1.1"
   },
   "grammarTransfer": false,
   "lexicalCases": 19,
   "license": "CC BY 4.0",
-  "manifestSha256": "625749eea633c8560fe797182f1885b7b25ea3df15148c17b7f4e6c21911268e",
+  "manifestSha256": "6677ebe8f4bd6613f05f93a69475ce562e95f04e673bd69ac573974ed9ede6c4",
   "provenance": {
     "commit": "8423afe47b9e8f24b7772e808af45c7159a6fe7e",
     "dataset": "macula-greek/SBLGNT/lowfat",

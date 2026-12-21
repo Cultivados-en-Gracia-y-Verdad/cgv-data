@@ -1,12 +1,12 @@
 {
-  "alignmentSha256": "128d11706ed044f1854fe3fae6dd845938a39ed1d7bfcd64c25a86111b9e717e",
+  "alignmentSha256": "94f2bb68e271d8986d41c4c8890ca812fa2ab12f9b4f0e8c300e909fdfdf9ea3",
   "attribution": "Scrivener 1894 / Maurice A. Robinson and STEPBible.org / Tyndale House Cambridge",
   "bookId": "filemon",
   "datasetId": "tr1894-morphology-filemon",
   "files": [
     {
       "path": "morphology/TR1894/filemon.morphology.json",
-      "sha256": "83f54123eef0c651d14a27ff473426dab6f4990a2f2bdab3d1929cad85a32232"
+      "sha256": "61894450bbc9c39a7a865f8f5100769fe5c57ffd4c996194ca061d7279883586"
     }
   ],
   "generator": "tools/export.py",
@@ -24,17 +24,17 @@
   },
   "lemmaSourceSha256": "312f723d7b8ef263bbdfb0451c9b8057125804dfff390b6f8544cff2a84b57f4",
   "license": "Public Domain (text and morphology), CC BY 4.0 (headwords)",
-  "lpfSourceCommit": "81997af51be47a32b597bac68408e24e32f5ddc0",
+  "lpfSourceCommit": "25e8e0e6dbce10f2184621918defc5f99d00d58c",
   "provider": "Robinson",
   "providerRevision": "7fd4d02c3e5adebd379ebfbc824040820dde10fc",
   "schemaVersion": 1,
   "sourceBookId": "filemon",
-  "sourceCommit": "cfebe5226589c883a961ffcd16414875dd867011",
+  "sourceCommit": "25e8e0e6dbce10f2184621918defc5f99d00d58c",
   "sourceRepository": "La-Palabra-Fiel/Biblia-LPF",
   "textRevision": "6049a43b135ed870f843b83eb6a04764fc796678",
-  "textSha256": "348fc1b8c49a00f592efceb7b4295258edc4c33ca7fa32ca2ac372bda7fa2d83",
+  "textSha256": "bc1a55e7378486b61466cd09f272b33cdeabaa7cc520ac209b51ed471a9a51f4",
   "textualBasis": "TR1894",
   "tokens": 340,
   "verses": 25,
-  "version": "1.0.0+cfebe5226589c883a961ffcd16414875dd867011"
+  "version": "1.0.0+25e8e0e6dbce10f2184621918defc5f99d00d58c"
 }

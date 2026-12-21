@@ -2,12 +2,13 @@
   "generated": true,
   "doNotEdit": true,
   "sourceRepository": "La-Palabra-Fiel/Biblia-LPF",
-  "sourceCommit": "81997af51be47a32b597bac68408e24e32f5ddc0",
+  "sourceCommit": "25e8e0e6dbce10f2184621918defc5f99d00d58c",
   "sourceFile": "alignment/nt/filemon/filemon-reverse-links.json",
-  "sourceSha256": "65063572d9fae3add7e409ff4461e3e5e2407fa65d68ba94057aed62ce74033f",
+  "sourceSha256": "0c47576e5191fe9d84e9e7cd952a13ce4562ab3248ec6f21fde9410c72ee781c",
   "generator": "tools/export.py",
-  "publishedAt": "2026-11-25T19:01:00Z",
+  "publishedAt": "2026-12-21T05:03:48Z",
   "bookId": "filemon",
+  "sourceBookId": "filemon",
   "textualBasis": "TR",
   "schemaVersion": 1,
   "numbering": "protestant",
@@ -1058,9 +1059,9 @@
       "reference": "Filemón 1:6",
       "status": "hand",
       "reviewedBy": "John",
-      "reviewedOn": "2026-11-25",
+      "reviewedOn": "2026-12-21",
       "sourceCandidate": "filemon-1-6.candidate-human-reviewed.json",
-      "approvalBindingSha256": "028682ee47d1050b56caacff300774f99025b3afafbdf3dd8203af785d15335e",
+      "approvalBindingSha256": "9474aed91cb95bc78b54c084c0234a9e5cd415924b1bfb47cb63365543e1bbfd",
       "units": [
         {
           "unitId": "5:0",
@@ -1260,9 +1261,9 @@
         },
         {
           "unitId": "5:14",
-          "surface": "nosotros",
+          "surface": "ustedes",
           "charStart": 88,
-          "charEnd": 96,
+          "charEnd": 95,
           "sourceTokenIds": [],
           "method": "hand",
           "status": "confirmed",
@@ -1273,8 +1274,8 @@
         {
           "unitId": "5:15",
           "surface": "hacia",
-          "charStart": 97,
-          "charEnd": 102,
+          "charStart": 96,
+          "charEnd": 101,
           "sourceTokenIds": [
             "n57001006016"
           ],
@@ -1287,8 +1288,8 @@
         {
           "unitId": "5:16",
           "surface": "Cristo",
-          "charStart": 103,
-          "charEnd": 109,
+          "charStart": 102,
+          "charEnd": 108,
           "sourceTokenIds": [
             "n57001006017"
           ],
@@ -1301,8 +1302,8 @@
         {
           "unitId": "5:17",
           "surface": "Jesús",
-          "charStart": 110,
-          "charEnd": 115,
+          "charStart": 109,
+          "charEnd": 114,
           "sourceTokenIds": [],
           "method": "hand",
           "status": "confirmed",
@@ -4902,14 +4903,14 @@
     }
   ],
   "readerTokenBridge": {
-    "schema": "lpf-tr-to-reader-token-bridge-v1",
-    "mappingPolicy": "exact-normalized-greek-forced-or-unique-v1",
+    "schema": "lpf-tr-to-reader-token-bridge-v2",
+    "mappingPolicy": "exact-normalized-greek-forced-or-unique-plus-reviewed-one-to-many-v2",
     "sourceTokenBasis": "Scrivener TR1894, SCV-authoritative token order",
     "readerTokenBasis": "SBLGNT token order used by MorphGNT",
     "referenceDataset": "Clear-Bible/macula-greek SBLGNT lowfat",
     "referenceRevision": "8423afe47b9e8f24b7772e808af45c7159a6fe7e",
     "bridgeFile": "source/greek/TR1894/reader-token-bridge.json",
-    "bridgeSha256": "07cb712c126e0cd1ac3d6d6c1ff4576a38641a1f98ae60dac7a594143464405b",
+    "bridgeSha256": "2d696df4ca44cb49a4ff1d62b7bed98b25a584efebd0d4f09a30404a761797fc",
     "canonicalSourceTokenField": "canonicalSourceTokenIds",
     "readerSourceTokenField": "sourceTokenIds",
     "canonicalTokenCount": 340,

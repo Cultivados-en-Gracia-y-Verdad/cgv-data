@@ -1,18 +1,18 @@
 {
-  "alignmentSha256": "94f2bb68e271d8986d41c4c8890ca812fa2ab12f9b4f0e8c300e909fdfdf9ea3",
+  "alignmentSha256": "6babe0f489db03d15dd3670837e8431c67dc268cb998fa9667ce92aa0706fbfb",
   "bookId": "filemon",
   "datasetId": "tr1894-morphology-filemon",
   "lemmaProvider": "STEPBible-TBESG",
   "lemmaRevision": "ed476a8ee6e3f7b3a46fc48af6c7dabc02387b1d",
   "lemmaSourceSha256": "312f723d7b8ef263bbdfb0451c9b8057125804dfff390b6f8544cff2a84b57f4",
-  "lpfSourceCommit": "25e8e0e6dbce10f2184621918defc5f99d00d58c",
+  "lpfSourceCommit": "09cd2c769a39c5560538c00905469f7f2ee8087a",
   "provider": "Robinson",
   "providerRevision": "7fd4d02c3e5adebd379ebfbc824040820dde10fc",
   "schemaVersion": 1,
   "sourceBookId": "filemon",
-  "sourceCommit": "25e8e0e6dbce10f2184621918defc5f99d00d58c",
+  "sourceCommit": "09cd2c769a39c5560538c00905469f7f2ee8087a",
   "sourceRepository": "La-Palabra-Fiel/Biblia-LPF",
-  "textSha256": "bc1a55e7378486b61466cd09f272b33cdeabaa7cc520ac209b51ed471a9a51f4",
+  "textSha256": "939eed337284358c603cd41e59be2a967ad366f2d59e475065e376089ceeb687",
   "textualBasis": "TR1894",
   "tokens": [
     {
@@ -9611,5 +9611,5 @@
       "verse": 25
     }
   ],
-  "version": "1.0.0+25e8e0e6dbce10f2184621918defc5f99d00d58c"
+  "version": "1.0.0+09cd2c769a39c5560538c00905469f7f2ee8087a"
 }

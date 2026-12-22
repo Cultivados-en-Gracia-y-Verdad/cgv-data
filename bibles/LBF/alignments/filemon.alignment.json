@@ -2,11 +2,11 @@
   "generated": true,
   "doNotEdit": true,
   "sourceRepository": "La-Palabra-Fiel/Biblia-LPF",
-  "sourceCommit": "25e8e0e6dbce10f2184621918defc5f99d00d58c",
+  "sourceCommit": "09cd2c769a39c5560538c00905469f7f2ee8087a",
   "sourceFile": "alignment/nt/filemon/filemon-reverse-links.json",
-  "sourceSha256": "0c47576e5191fe9d84e9e7cd952a13ce4562ab3248ec6f21fde9410c72ee781c",
+  "sourceSha256": "65f2236bec557c9aee14344a538dd1c7038cc0a5226b03faaf406564b26e13e5",
   "generator": "tools/export.py",
-  "publishedAt": "2026-12-21T05:03:48Z",
+  "publishedAt": "2026-12-22T00:34:40Z",
   "bookId": "filemon",
   "sourceBookId": "filemon",
   "textualBasis": "TR",
@@ -1720,9 +1720,9 @@
       "reference": "Filemón 1:9",
       "status": "hand",
       "reviewedBy": "John",
-      "reviewedOn": "2026-11-25",
+      "reviewedOn": "2026-12-21",
       "sourceCandidate": "filemon-1-9.candidate-human-reviewed.json",
-      "approvalBindingSha256": "e9d76694c5fd6d4784ade7d5b008c946b807be1662d5ff6c29f7701b5fb18416",
+      "approvalBindingSha256": "71296d616f5aed5081aaafbd4062da089f46778b4afc92f0a7ef3ea85112c100",
       "units": [
         {
           "unitId": "8:0",
@@ -1758,9 +1758,9 @@
         },
         {
           "unitId": "8:2",
-          "surface": "te exhorto",
+          "surface": "te ruego",
           "charStart": 19,
-          "charEnd": 29,
+          "charEnd": 27,
           "sourceTokenIds": [
             "n57001009005"
           ],
@@ -1773,8 +1773,8 @@
         {
           "unitId": "8:3",
           "surface": "siendo tal como soy",
-          "charStart": 31,
-          "charEnd": 50,
+          "charStart": 29,
+          "charEnd": 48,
           "sourceTokenIds": [
             "n57001009006",
             "n57001009007",
@@ -1791,8 +1791,8 @@
         {
           "unitId": "8:4",
           "surface": "Pablo",
-          "charStart": 52,
-          "charEnd": 57,
+          "charStart": 50,
+          "charEnd": 55,
           "sourceTokenIds": [
             "n57001009009"
           ],
@@ -1805,8 +1805,8 @@
         {
           "unitId": "8:5",
           "surface": "anciano",
-          "charStart": 59,
-          "charEnd": 66,
+          "charStart": 57,
+          "charEnd": 64,
           "sourceTokenIds": [
             "n57001009010"
           ],
@@ -1819,8 +1819,8 @@
         {
           "unitId": "8:6",
           "surface": "y",
-          "charStart": 68,
-          "charEnd": 69,
+          "charStart": 66,
+          "charEnd": 67,
           "sourceTokenIds": [
             "n57001009012"
           ],
@@ -1833,8 +1833,8 @@
         {
           "unitId": "8:7",
           "surface": "ahora",
-          "charStart": 70,
-          "charEnd": 75,
+          "charStart": 68,
+          "charEnd": 73,
           "sourceTokenIds": [
             "n57001009011"
           ],
@@ -1847,8 +1847,8 @@
         {
           "unitId": "8:8",
           "surface": "también",
-          "charStart": 76,
-          "charEnd": 83,
+          "charStart": 74,
+          "charEnd": 81,
           "sourceTokenIds": [
             "n57001009013"
           ],
@@ -1861,8 +1861,8 @@
         {
           "unitId": "8:9",
           "surface": "prisionero",
-          "charStart": 84,
-          "charEnd": 94,
+          "charStart": 82,
+          "charEnd": 92,
           "sourceTokenIds": [
             "n57001009014"
           ],
@@ -1875,29 +1875,29 @@
         {
           "unitId": "8:10",
           "surface": "de Cristo",
-          "charStart": 95,
-          "charEnd": 104,
+          "charStart": 93,
+          "charEnd": 102,
           "sourceTokenIds": [
-            "n57001009016"
+            "n57001009015"
           ],
           "method": "hand",
           "status": "confirmed",
           "canonicalSourceTokenIds": [
-            "n57001009015"
+            "n57001009016"
           ]
         },
         {
           "unitId": "8:11",
           "surface": "Jesús",
-          "charStart": 105,
-          "charEnd": 110,
+          "charStart": 103,
+          "charEnd": 108,
           "sourceTokenIds": [
-            "n57001009015"
+            "n57001009016"
           ],
           "method": "hand",
           "status": "confirmed",
           "canonicalSourceTokenIds": [
-            "n57001009016"
+            "n57001009015"
           ]
         }
       ]

@@ -7,7 +7,7 @@
      alignment_by: John Wry
      alignment_on: 2026-12-21
      source: Biblia-LBF/translation/nt/filemon.md
-     sourceCommit: 25e8e0e6dbce10f2184621918defc5f99d00d58c
+     sourceCommit: 09cd2c769a39c5560538c00905469f7f2ee8087a
 -->
 filemon 1:1 Pablo, prisionero de Cristo Jesús, y Timoteo, el hermano, a Filemón, el amado y colaborador nuestro:
 filemon 1:2 y a Apia, la amada, y a Arquipo, nuestro compañero de armas, y a la congregación en tu casa:
@@ -17,7 +17,7 @@ filemon 1:5 al oír de tu amor y de la fe que tienes hacia el Señor Jesús y ha
 filemon 1:6 para que la comunión de tu fe sea eficaz en el conocimiento de todo lo bueno que hay en ustedes hacia Cristo Jesús.
 filemon 1:7 Pues tenemos mucha alegría y consuelo por tu amor, porque las entrañas de los santos han recibido descanso por medio de ti, hermano.
 filemon 1:8 Por eso, aunque tengo mucha confianza en Cristo para ordenarte lo que corresponde,
-filemon 1:9 por amor, más bien te exhorto, siendo tal como soy: Pablo, anciano, y ahora también prisionero de Cristo Jesús;
+filemon 1:9 por amor, más bien te ruego, siendo tal como soy: Pablo, anciano, y ahora también prisionero de Cristo Jesús;
 filemon 1:10 Te ruego por mi hijo Onésimo, a quien engendré en mis cadenas.
 filemon 1:11 El que antes *era* inútil para ti, pero ahora *es* útil para ti y para mí, a quien envié de vuelta.
 filemon 1:12 Y tú, recíbelo, es decir, mis entrañas.

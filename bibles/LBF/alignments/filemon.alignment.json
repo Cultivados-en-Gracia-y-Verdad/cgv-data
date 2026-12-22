@@ -2,11 +2,11 @@
   "generated": true,
   "doNotEdit": true,
   "sourceRepository": "La-Palabra-Fiel/Biblia-LPF",
-  "sourceCommit": "09cd2c769a39c5560538c00905469f7f2ee8087a",
+  "sourceCommit": "c910afe9e3a387cb5203de43865d45e0ff50407a",
   "sourceFile": "alignment/nt/filemon/filemon-reverse-links.json",
-  "sourceSha256": "65f2236bec557c9aee14344a538dd1c7038cc0a5226b03faaf406564b26e13e5",
+  "sourceSha256": "ac3966e14d7985a5d718521c2b8ded27c1a0863c21295f282de736446f5ef530",
   "generator": "tools/export.py",
-  "publishedAt": "2026-12-22T00:34:40Z",
+  "publishedAt": "2026-12-22T09:54:44Z",
   "bookId": "filemon",
   "sourceBookId": "filemon",
   "textualBasis": "TR",
@@ -1720,9 +1720,9 @@
       "reference": "Filemón 1:9",
       "status": "hand",
       "reviewedBy": "John",
-      "reviewedOn": "2026-12-21",
+      "reviewedOn": "2026-12-22",
       "sourceCandidate": "filemon-1-9.candidate-human-reviewed.json",
-      "approvalBindingSha256": "71296d616f5aed5081aaafbd4062da089f46778b4afc92f0a7ef3ea85112c100",
+      "approvalBindingSha256": "2311313284601ac816cb5c7fd7dccc6e342723851f3c901e66724108f04b6772",
       "units": [
         {
           "unitId": "8:0",
@@ -1874,9 +1874,23 @@
         },
         {
           "unitId": "8:10",
-          "surface": "de Cristo",
+          "surface": "de Jesús",
           "charStart": 93,
-          "charEnd": 102,
+          "charEnd": 101,
+          "sourceTokenIds": [
+            "n57001009016"
+          ],
+          "method": "hand",
+          "status": "confirmed",
+          "canonicalSourceTokenIds": [
+            "n57001009015"
+          ]
+        },
+        {
+          "unitId": "8:11",
+          "surface": "el",
+          "charStart": 104,
+          "charEnd": 106,
           "sourceTokenIds": [
             "n57001009015"
           ],
@@ -1887,17 +1901,17 @@
           ]
         },
         {
-          "unitId": "8:11",
-          "surface": "Jesús",
-          "charStart": 103,
-          "charEnd": 108,
+          "unitId": "8:12",
+          "surface": "Cristo",
+          "charStart": 108,
+          "charEnd": 114,
           "sourceTokenIds": [
-            "n57001009016"
+            "n57001009015"
           ],
           "method": "hand",
           "status": "confirmed",
           "canonicalSourceTokenIds": [
-            "n57001009015"
+            "n57001009016"
           ]
         }
       ]

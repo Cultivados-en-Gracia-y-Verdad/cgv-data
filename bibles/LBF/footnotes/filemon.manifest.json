@@ -1,0 +1,13 @@
+{
+  "bookId": "filemon",
+  "count": 2,
+  "datasetId": "lpf-footnotes-filemon",
+  "license": "CC-BY-NC-ND-4.0",
+  "lpfSha256": "66ea94d71d75948b7bec30fedd4d674d1b334e55c756d59187e9a9a2c4a74105",
+  "lpfSourceCommit": "c910afe9e3a387cb5203de43865d45e0ff50407a",
+  "schemaVersion": 1,
+  "sha256": "092763837ad3bd3ba65d431da2cb414a3de88b0760d9e5eddd11ff13d743dd3c",
+  "sourceCommit": "605cdc2d8823999cbdc1a5570b7cc39c588f3841",
+  "sourceRepository": "La-Palabra-Fiel/Biblia-LPF",
+  "version": "1.0.0"
+}

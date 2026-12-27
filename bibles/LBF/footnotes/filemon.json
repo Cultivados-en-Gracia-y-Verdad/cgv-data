@@ -1,0 +1,24 @@
+{
+  "bookId": "filemon",
+  "entries": [
+    {
+      "body": "La LPF mantiene «Jesús» y «Cristo» como dos palabras, en el orden en que aparecen en griego. Por eso no las une en «Jesucristo». La cursiva indica que la LPF añade «el» en español. Cuando el orden se invierte, se lee «Cristo Jesús» (Filemón 1:1, 6, 23).",
+      "end": 89,
+      "id": "filemon-1-3-cristo",
+      "ref": "1:3",
+      "span": "Jesús, *el* Cristo",
+      "start": 71,
+      "status": "published"
+    },
+    {
+      "body": "La LPF usa «hacia» dos veces. En «hacia el Señor Jesús» traduce la preposición griega πρός y en «hacia todos los santos» traduce εἰς.",
+      "end": 85,
+      "id": "filemon-1-5-hacia",
+      "ref": "1:5",
+      "span": "hacia el Señor Jesús y hacia todos los santos",
+      "start": 40,
+      "status": "published"
+    }
+  ],
+  "schemaVersion": 1
+}

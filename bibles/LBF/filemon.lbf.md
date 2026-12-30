@@ -3,16 +3,16 @@
      translation: done
      alignment: done
      translation_by: John Wry
-     translation_on: 2026-12-22
+     translation_on: 2026-12-29
      alignment_by: John Wry
-     alignment_on: 2026-12-22
+     alignment_on: 2026-12-29
      source: Biblia-LBF/translation/nt/filemon.md
-     sourceCommit: c910afe9e3a387cb5203de43865d45e0ff50407a
+     sourceCommit: 4649d1e13f5646cf92b3a3b1d80e65ded933cdac
 -->
 filemon 1:1 Pablo, prisionero de Cristo Jesús, y Timoteo, el hermano, a Filemón, el amado y colaborador nuestro:
 filemon 1:2 y a Apia, la amada, y a Arquipo, nuestro compañero de armas, y a la congregación en tu casa:
 filemon 1:3 Gracia y paz para ustedes de parte de Dios, nuestro Padre, y del Señor Jesús, *el* Cristo.
-filemon 1:4 Doy gracias siempre a mi Dios, haciendo mención de ti en mis oraciones.
+filemon 1:4 Doy gracias siempre a mi Dios, haciendo mención de ti en mis oraciones
 filemon 1:5 al oír de tu amor y de la fe que tienes hacia el Señor Jesús y hacia todos los santos,
 filemon 1:6 para que la comunión de tu fe sea eficaz en el conocimiento de todo lo bueno que hay en ustedes hacia Cristo Jesús.
 filemon 1:7 Pues tenemos mucha alegría y consuelo por tu amor, porque las entrañas de los santos han recibido descanso por medio de ti, hermano.
